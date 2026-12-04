@@ -1,0 +1,47 @@
+VIDEOS DEL REGALO
+=================
+
+Hay dos tipos de video:
+
+  A) ACTIVOS en la demo: 3 videos de recuerdos (la ventanita que se abre al tocar un momento) y 1 video del mensaje final
+     (pista oculta "¿Una canción más?"). Van mudos y en bucle (o con sonido y controles si pones videoSound: true).
+
+  B) OPCIONALES, APAGADOS por defecto: 9 videos de fondo (algunas secciones comparten el mismo). La demo usa el fondo de arcos y listones;
+     si quieres que cada sección muestre su video detrás de sus pantallas, en js/config.js pon  videoBackground: true.
+
+Los 13 videos de esta carpeta son de EJEMPLO: los genera tools/make_videos.js animando las fotos de assets/img
+(movimiento suave, luces, partículas y el color de cada sección). Se reemplazan por los del cliente.
+
+  Qué es                                         Archivo                 Póster              Dónde se configura
+  --------------------------------------------   --------------------    ----------------    ------------------------------
+  Recuerdo 1, 2 y 3 de "Momentos"   (A)          momento-1/2/3.mp4       momento-1/2/3.jpg   moments.items[n].video / poster
+  Mensaje final (pista oculta)      (A)          mensaje-final.mp4       mensaje-final.jpg   final.hidden.video / poster
+  Fondo de Portada                  (B)          portada.mp4             portada.jpg         sections[0].video / poster
+  Fondo de Tiempo juntos y Cifras   (B)          tiempo.mp4              tiempo.jpg          sections[1] y sections[2]
+  Fondo de Género                   (B)          genero.mp4              genero.jpg          sections[3]
+  Fondo de Adivina (quiz)           (B)          quiz.mp4                quiz.jpg            sections[4]
+  Fondo de Momentos (y de las fotos que se deslizan, que van dentro de Momentos)
+                                    (B)          momentos.mp4            momentos.jpg        sections[5]
+  Fondo de Fotomatón                (B)          fotomaton.mp4           fotomaton.jpg       sections[6]
+  Fondo de Tu persona               (B)          persona.mp4             persona.jpg         sections[7]
+  Alma gemela                       —            (sin video: el fondo es el globo, que dibuja js/globe.js)
+  Fondo de Futuro                   (B)          futuro.mp4              futuro.jpg          sections[9]
+  Fondo de Final y Resumen          (B)          final.mp4               final.jpg           sections[10] y sections[11]
+
+CÓMO REEMPLAZAR UNO
+  1. Guarda el video del cliente en esta carpeta (con el mismo nombre no hay que tocar nada más).
+  2. Si usas otro nombre, cambia la ruta en js/config.js.
+  3. Guarda una imagen del primer cuadro como póster (.jpg) y ponla en poster. Es lo que se ve mientras carga
+     y lo que se queda en pantalla si el celular tiene ahorro de datos o "reducir movimiento".
+
+FORMATO RECOMENDADO
+  - Fondos de sección: vertical 9:16 (540×960 o 720×1280). Recuerdos y mensaje final: 4:5 (640×800).
+  - MP4 H.264 (compatible con iPhone y Android), 6 a 12 segundos, menos de 2 MB cada uno.
+  - Los fondos de sección van siempre en silencio para que NUNCA tapen la música.
+  - Para que el bucle no se note, que el último cuadro se parezca al primero.
+  - Si un video de recuerdo debe sonar (con controles), pon  videoSound: true  en ese momento; la música baja mientras suena.
+  - Dejar el campo vacío ("") es válido: esa sección o recuerdo se ve solo con su foto o su fondo, sin errores.
+
+PARA GENERAR LOS DE EJEMPLO OTRA VEZ
+  node tools/make_videos.js            (todos)      node tools/make_videos.js quiz persona      (solo esos)
+  Necesita Node, Playwright (Chromium) y ffmpeg.
