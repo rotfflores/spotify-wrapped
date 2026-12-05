@@ -1,0 +1,75 @@
+{
+  "client": "Dieter y Odalys",
+  "photos_are_demo_stock": false,
+  "note": "Fotos de la pareja enviadas por WhatsApp el 2026-12-05, recortadas al tamaño de cada hueco. NO ejecutar tools/download_assets.py ni tools/make_assets.py: traerían las fotos de la demo.",
+  "assets": [
+    {
+      "file": "assets/img/persona.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.46 AM.jpeg"
+    },
+    {
+      "file": "assets/img/genero-1.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.50 AM (1).jpeg"
+    },
+    {
+      "file": "assets/img/genero-2.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.50 AM.jpeg"
+    },
+    {
+      "file": "assets/img/genero-3.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.50 AM (3).jpeg"
+    },
+    {
+      "file": "assets/img/quiz-intro.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.46 AM (1).jpeg"
+    },
+    {
+      "file": "assets/img/momento-1.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.51 AM.jpeg"
+    },
+    {
+      "file": "assets/img/momento-2.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.49 AM.jpeg"
+    },
+    {
+      "file": "assets/img/momento-3.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.48 AM.jpeg"
+    },
+    {
+      "file": "assets/img/plan-1.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.47 AM (1).jpeg"
+    },
+    {
+      "file": "assets/img/plan-2.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.46 AM (2).jpeg"
+    },
+    {
+      "file": "assets/img/final-1.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.47 AM (2).jpeg"
+    },
+    {
+      "file": "assets/img/final-2.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.47 AM.jpeg"
+    },
+    {
+      "file": "assets/img/video-poster.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.48 AM (2).jpeg"
+    },
+    {
+      "file": "assets/img/fotomaton-1.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.48 AM (1).jpeg"
+    },
+    {
+      "file": "assets/img/fotomaton-2.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.50 AM (2).jpeg"
+    },
+    {
+      "file": "assets/img/fotomaton-3.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.51 AM (1).jpeg"
+    },
+    {
+      "file": "assets/img/fotomaton-4.jpg",
+      "source": "WhatsApp Image 2026-12-05 at 9.56.45 AM.jpeg"
+    }
+  ]
+}
