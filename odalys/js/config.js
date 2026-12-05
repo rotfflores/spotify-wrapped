@@ -27,7 +27,7 @@ window.WRAPPED = {
   demo: { enabled: false, label: "Demo · Rotf Studio", ctaText: "Crea el tuyo con Rotf Studio", ctaUrl: "" },
 
   /* ---------- 2. CANCIONES (las 10 del cliente; Bailar es la especial: es la canción #1 del quiz y la pista oculta) ----------
-     file: ruta en assets/audio · cover: portada (opcional; si falta, la canción funciona igual) · volume: 0 a 1
+     file: ruta en assets/audio · cover: portada (opcional; si falta, la canción funciona igual). Aquí son las carátulas oficiales servidas desde el CDN de Apple (iTunes); si quieres tenerlas en local, guárdalas en assets/img y cambia la ruta · volume: 0 a 1
      startAt: segundo en que entra la canción (y al que vuelve al repetirse). Aquí es el CLÍMAX de cada una: el coro final tras el
               último quiebre. Está ~1 s antes del golpe para que el fundido de entrada no se coma el primer acorde.
               Se detectó analizando la energía y la repetición de cada audio. Para cambiarlo, pon otro segundo (mm:ss → mm*60+ss).
@@ -36,16 +36,16 @@ window.WRAPPED = {
      Todas las canciones están igualadas a –12 LUFS en su clímax (misma sonoridad entre una y otra; en iPhone el volumen no se puede
      ajustar desde la página, así que se igualó en los archivos). Por eso `volume` es 0.9 en todas. */
   tracks: {
-    september:  { file: "assets/audio/september.mp3",      title: "September",       artist: "Earth, Wind & Fire",             startAt: 172.6, endAt: 205.0, volume: 0.9 },  // 2:54 · el «ba-dee-ya» final; antes del fade
-    wannabe:    { file: "assets/audio/wannabe.mp3",        title: "Wannabe",         artist: "Spice Girls",                    startAt: 177.3, endAt: 212.8, volume: 0.9 },  // 2:58 · último coro (el archivo es del video: la canción empieza en 0:49)
-    joga:       { file: "assets/audio/joga-bonito.mp3",    title: "Joga Bonito",     artist: "Sabino",                         startAt: 146.3, endAt: 193.0, volume: 0.9 },  // 2:27 · coro final tras el quiebre
-    bailar:     { file: "assets/audio/bailar.mp3",         title: "Bailar",          artist: "Leonel García",                  startAt: 196.0, endAt: 246.5, volume: 0.9 },  // 3:17 · CANCIÓN ESPECIAL: coro final con toda la banda tras el puente
-    torpe:      { file: "assets/audio/torpe.mp3",          title: "Torpe",           artist: "Los Rumberos ft. Sabino",        startAt: 146.0, endAt: 232.0, volume: 0.9 },  // 2:27 · entra la banda tras el quiebre y sigue con el coro
-    suavemente: { file: "assets/audio/suavemente.mp3",     title: "Suavemente",      artist: "Soolking",                       startAt: 112.8, endAt: 140.0, volume: 0.9 },  // 1:54 · último coro tras el puente
-    cursi:      { file: "assets/audio/cursi.mp3",          title: "Cursi",           artist: "Chucho Rivas",                   startAt: 134.8, endAt: 195.0, volume: 0.9 },  // 2:16 · coro final
-    xt4s1s:     { file: "assets/audio/xt4s1s.mp3",         title: "XT4S1S",          artist: "Danna",                          startAt: 213.4, endAt: 254.5, volume: 0.9 },  // 3:34 · el golpe tras los cortes; coro final (el archivo es del video)
-    perderme:   { file: "assets/audio/perderme-en-ti.mp3", title: "Perderme en ti",  artist: "Lola Club",                      startAt: 132.8, endAt: 184.0, volume: 0.9 },  // 2:14 · tras el corte, coro hasta el final
-    ilmondo:    { file: "assets/audio/il-mondo.mp3",       title: "Il Mondo",        artist: "Ennio Morricone & Jimmy Fontana", startAt: 86.0, endAt: 142.5, volume: 0.9 },  // 1:27 · la última vuelta del tema, con toda la orquesta
+    september:  { file: "assets/audio/september.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5c/8e/19/5c8e191d-b458-fc29-54ef-bd9367835044/886447618547.jpg/600x600bb.jpg",      title: "September",       artist: "Earth, Wind & Fire",             startAt: 172.6, endAt: 205.0, volume: 0.9 },  // 2:54 · el «ba-dee-ya» final; antes del fade
+    wannabe:    { file: "assets/audio/wannabe.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/85/6e/88856e99-7323-7737-3634-435da9fcefa0/13UABIM59225.rgb.jpg/600x600bb.jpg",        title: "Wannabe",         artist: "Spice Girls",                    startAt: 177.3, endAt: 212.8, volume: 0.9 },  // 2:58 · último coro (el archivo es del video: la canción empieza en 0:49)
+    joga:       { file: "assets/audio/joga-bonito.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/69/9c/cc699c88-3346-2bbd-0a7b-6e706c747c37/196925136105.jpg/600x600bb.jpg",    title: "Joga Bonito",     artist: "Sabino",                         startAt: 146.3, endAt: 193.0, volume: 0.9 },  // 2:27 · coro final tras el quiebre
+    bailar:     { file: "assets/audio/bailar.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/c8/8b/d1c88bd8-2c41-4645-3719-a6fe8f5e9d85/886447333440.jpg/600x600bb.jpg",         title: "Bailar",          artist: "Leonel García",                  startAt: 196.0, endAt: 246.5, volume: 0.9 },  // 3:17 · CANCIÓN ESPECIAL: coro final con toda la banda tras el puente
+    torpe:      { file: "assets/audio/torpe.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3b/81/67/3b81674d-4170-8137-a71c-c3fd819dda21/0.jpg/600x600bb.jpg",          title: "Torpe",           artist: "Los Rumberos ft. Sabino",        startAt: 146.0, endAt: 232.0, volume: 0.9 },  // 2:27 · entra la banda tras el quiebre y sigue con el coro
+    suavemente: { file: "assets/audio/suavemente.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/27/29/2c/27292cef-ab2e-0d78-c5ce-623ca970bdd4/22UMGIM18504.rgb.jpg/600x600bb.jpg",     title: "Suavemente",      artist: "Soolking",                       startAt: 112.8, endAt: 140.0, volume: 0.9 },  // 1:54 · último coro tras el puente
+    cursi:      { file: "assets/audio/cursi.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/51/fe/c1/51fec1e4-b52a-b7fc-2e78-24da62070dd5/195081602189.jpg/600x600bb.jpg",          title: "Cursi",           artist: "Chucho Rivas",                   startAt: 134.8, endAt: 195.0, volume: 0.9 },  // 2:16 · coro final
+    xt4s1s:     { file: "assets/audio/xt4s1s.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c4/54/28/c45428dd-4bef-c2e7-5f0b-4ed92e819257/22UMGIM69069.rgb.jpg/600x600bb.jpg",         title: "XT4S1S",          artist: "Danna",                          startAt: 213.4, endAt: 254.5, volume: 0.9 },  // 3:34 · el golpe tras los cortes; coro final (el archivo es del video)
+    perderme:   { file: "assets/audio/perderme-en-ti.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/12/b2/80/12b280d1-ae22-b6a1-555f-e79b3a3f55c3/196925524803.jpg/600x600bb.jpg", title: "Perderme en ti",  artist: "Lola Club",                      startAt: 132.8, endAt: 184.0, volume: 0.9 },  // 2:14 · tras el corte, coro hasta el final
+    ilmondo:    { file: "assets/audio/il-mondo.mp3", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music/8d/c0/81/mzi.exygqfdb.jpg/600x600bb.jpg",       title: "Il Mondo",        artist: "Ennio Morricone & Jimmy Fontana", startAt: 86.0, endAt: 142.5, volume: 0.9 },  // 1:27 · la última vuelta del tema, con toda la orquesta
   },
 
   /* ---------- 3. VIDEO DE FONDO (opcional) ----------
@@ -143,11 +143,11 @@ window.WRAPPED = {
     answer: 2,                       // índice (empezando en 0) de la opción correcta
     answerTrack: "bailar",           // canción que suena al revelar (clave de `tracks`)
     options: [                       // cover (opcional): portada de la canción; sin portada la opción se ve solo con el texto
-      { title: "Cursi",            artist: "Chucho Rivas",
+      { title: "Cursi",            artist: "Chucho Rivas", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/51/fe/c1/51fec1e4-b52a-b7fc-2e78-24da62070dd5/195081602189.jpg/600x600bb.jpg",
         reaction: "Ay, qué cursi… y me encanta 😏 Pero no, no es esta." },
-      { title: "Perderme en ti",   artist: "Lola Club",
+      { title: "Perderme en ti",   artist: "Lola Club", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/12/b2/80/12b280d1-ae22-b6a1-555f-e79b3a3f55c3/196925524803.jpg/600x600bb.jpg",
         reaction: "Casi… porque contigo sí me pierdo. Pero hay una que nos queda todavía mejor." },
-      { title: "Bailar",           artist: "Leonel García",
+      { title: "Bailar",           artist: "Leonel García", cover: "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/c8/8b/d1c88bd8-2c41-4645-3719-a6fe8f5e9d85/886447333440.jpg/600x600bb.jpg",
         reaction: "¡La conoces mejor que nadie! 🥹" },
     ],
     revealKicker: "La canción que elegí para nosotros",
