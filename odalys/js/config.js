@@ -234,7 +234,8 @@ window.WRAPPED = {
 
   /* ---------- 10. TU PERSONA MÁS ESCUCHADA (nota de voz) ---------- */
   person: {
-    kicker: "Este año hubo una voz que siempre quise volver a escuchar…",
+    kicker: "Este año hubo alguien a quien siempre quise volver a escuchar…",
+    voiceNote: false,        // false = sin nota de voz: la tarjeta no tiene botón de reproducir y al tocarla muestra la dedicatoria
     packTitle: "Tu\npersona\nfavorita",       // texto grande del paquete de tarjetas
     packSub: "Paquete de tarjetas coleccionables",
     packHint: "Toca para abrir *crujidos*",

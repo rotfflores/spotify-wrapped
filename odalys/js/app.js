@@ -625,7 +625,7 @@
   sc.push({
     sec: SEC("persona"), id: "person", pill: true, mode: "wait", tone: "lav", vid: "deep",
     build(el) {
-      const P = WR.person, C = P.card || {}, name = C.name || WR.to, sec = WR.sections[SEC("persona")];
+      const P = WR.person, C = P.card || {}, name = C.name || WR.to, sec = WR.sections[SEC("persona")], noVoice = P.voiceNote === false;
       const bars = Array.from({ length: 27 }, (_, k) => `<i style="--k:${k};--h:${(.25 + Math.abs(Math.sin(k * 1.7)) * .75).toFixed(2)}"></i>`).join("");
       el.classList.add("cards");
       el.innerHTML = `<div class="glow"></div>
@@ -645,8 +645,8 @@
               <div class="nm fit">${h(name)}</div>
               <div class="stats"><div><small>${h((C.statL || {}).label || "")}</small><b>${h((C.statL || {}).value || "")}</b></div><div><small>${h((C.statR || {}).label || "")}</small><b>${h((C.statR || {}).value || "")}</b></div></div>
               <div class="side">WRAPPED${h(WR.year)}</div><div class="tag">${h(C.top || "")}</div><div class="num">${h(C.number || "")}</div>
-              <button class="playbtn" id="btnVoice" aria-label="${h(P.playLabel)}"><i>${IC.play}</i>${h(P.playLabel)}</button>
-              <div class="vstate" id="vstate" hidden><div class="wave live">${bars}</div><div class="vprog"><i id="vp"></i></div><div class="vtext" id="vt">Reproduciendo…</div></div>
+              ${noVoice ? "" : `<button class="playbtn" id="btnVoice" aria-label="${h(P.playLabel)}"><i>${IC.play}</i>${h(P.playLabel)}</button>
+              <div class="vstate" id="vstate" hidden><div class="wave live">${bars}</div><div class="vprog"><i id="vp"></i></div><div class="vtext" id="vt">Reproduciendo…</div></div>`}
             </div>
             <div class="face back">
               <div class="bk">${h(P.dedicationTitle)}</div>
@@ -656,19 +656,23 @@
           </div></div>
         </div>
         <div class="deck-hint a" id="deckHint" style="--d:3">${em(S.voice ? "Toca la tarjeta para voltearla" : (P.packHint || "Toca para abrir *crujidos*"))}</div>
-        <div class="card-actions" id="cardActions">${S.voice ? `<button class="link" id="btnAgain">↺ Escuchar otra vez</button>` : ""}</div>`;
+        <div class="card-actions" id="cardActions">${S.voice && !noVoice ? `<button class="link" id="btnAgain">↺ Escuchar otra vez</button>` : ""}</div>`;
       const deck = $("#deck", el), pcard = $("#pcard", el), hint = $("#deckHint", el), actions = $("#cardActions", el);
       const open = () => {
         if (deck.classList.contains("open")) return;
         Sfx.crinkle(); deck.classList.add("open");
-        hint.innerHTML = em(P.openHint || "Toca el botón para escuchar su nota de voz");
+        hint.innerHTML = em(P.openHint || (noVoice ? "Toca la tarjeta para leer tu dedicatoria" : "Toca el botón para escuchar su nota de voz"));
         setTimeout(() => fit(el), 60);
       };
       $("#pack", el).addEventListener("click", open);
       const again = () => { Sfx.tap(); S.voice = false; pcard.classList.remove("flipped", "voicing"); actions.innerHTML = ""; $("#btnVoice", el).hidden = false; updateUI(); };
       const wireAgain = () => { const b = $("#btnAgain", el); b && b.addEventListener("click", again); };
       wireAgain();
-      pcard.addEventListener("click", e => { if (e.target.closest("#btnVoice")) return; if (S.voice) { pcard.classList.toggle("flipped"); Sfx.tap(); } });
+      pcard.addEventListener("click", e => {
+        if (e.target.closest("#btnVoice")) return;
+        if (noVoice && !S.voice) { if (!deck.classList.contains("open")) return; pcard.classList.add("flipped"); S.voice = true; Sfx.pop(); hint.innerHTML = em("Toca la tarjeta para voltearla"); confetti(); updateUI(); return; }   // sin nota de voz: tocar la tarjeta muestra la dedicatoria
+        if (S.voice) { pcard.classList.toggle("flipped"); Sfx.tap(); }
+      });
       const showDedication = () => {
         $("#vstate", el).hidden = true; $("#btnVoice", el).hidden = false; pcard.classList.remove("voicing");
         pcard.classList.add("flipped"); S.voice = true; Music.setDuck(1);
@@ -696,7 +700,7 @@
         const p = a.play(); p && p.catch && p.catch(fallback);
         built.person._voice = a;
       };
-      $("#btnVoice", el).addEventListener("click", startVoice);
+      if (!noVoice) $("#btnVoice", el).addEventListener("click", startVoice);
     },
     leave() { const a = built.person && built.person._voice; if (a) { try { a.pause(); } catch (e) {} } Music.setDuck(1); },
     ready: () => S.voice,
