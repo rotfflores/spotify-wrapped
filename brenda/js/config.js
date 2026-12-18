@@ -27,7 +27,7 @@ window.WRAPPED = {
   demo: { enabled: false, label: "Demo · Rotf Studio", ctaText: "Crea el tuyo con Rotf Studio", ctaUrl: "" },
 
   /* ---------- 2. CANCIONES (las 11 del cliente, todas de Santiago Cruz; «Y si te quedas, ¿qué?» es la especial: es la canción #1 del quiz y la pista oculta) ----------
-     file: ruta en assets/audio · cover: portada (opcional; si falta, la canción funciona igual y el quiz y la tarjeta usan fotos de la pareja) · volume: 0 a 1
+     file: ruta en assets/audio · cover: portada (opcional). Las 11 son del álbum «Cruce de Caminos» (2009), así que todas usan su carátula oficial (iTunes, 600×600) · volume: 0 a 1
      startAt: segundo en que entra la canción (y al que vuelve al repetirse). Aquí es el CLÍMAX de cada una: el coro final tras el
               último quiebre. Está ~1 s antes del golpe para que el fundido de entrada no se coma el primer acorde.
               Se detectó analizando la energía y la repetición de cada audio. Para cambiarlo, pon otro segundo (mm:ss → mm*60+ss).
@@ -35,17 +35,17 @@ window.WRAPPED = {
      Todas las canciones están igualadas a –12 LUFS en su clímax (misma sonoridad entre una y otra; en iPhone el volumen no se puede
      ajustar desde la página, así que se igualó en los archivos). Por eso `volume` es 0.9 en todas. */
   tracks: {
-    mariposas: { file: "assets/audio/mariposas.mp3",       title: "Mariposas en la panza",  artist: "Santiago Cruz", startAt: 177.2, endAt: 224.5, volume: 0.9 },  // 2:58 · entra toda la banda en el coro final
-    cara:      { file: "assets/audio/cara-y-cruz.mp3",     title: "Cara y cruz",            artist: "Santiago Cruz", startAt: 155.4, endAt: 213.5, volume: 0.9 },  // 2:36 · último coro
-    quemasda:  { file: "assets/audio/que-mas-da.mp3",      title: "¿Qué más da?",           artist: "Santiago Cruz", startAt: 122.8, endAt: 166.0, volume: 0.9 },  // 2:04 · golpe tras el quiebre
-    quedas:    { file: "assets/audio/y-si-te-quedas.mp3",  title: "Y si te quedas, ¿qué?",  artist: "Santiago Cruz", startAt: 161.0, endAt: 206.0, volume: 0.9 },  // 2:42 · CANCIÓN ESPECIAL: coro final, antes del fade
-    zapatos:   { file: "assets/audio/en-tus-zapatos.mp3",  title: "En tus zapatos",         artist: "Santiago Cruz", startAt: 161.5, endAt: 229.0, volume: 0.9 },  // 2:43 · coro final hasta antes del cierre suave
-    guardia:   { file: "assets/audio/baja-la-guardia.mp3", title: "Baja la guardia",        artist: "Santiago Cruz", startAt: 152.1, endAt: 224.0, volume: 0.9 },  // 2:33 · sube la banda tras el puente
-    apesar:    { file: "assets/audio/a-pesar-de-mi.mp3",   title: "A pesar de mí",          artist: "Santiago Cruz", startAt: 166.2, endAt: 201.5, volume: 0.9 },  // 2:47 · último coro
-    peor:      { file: "assets/audio/tu-peor-version.mp3", title: "Tu peor versión (Mrs. Hyde)", artist: "Santiago Cruz", startAt: 167.8, endAt: 245.0, volume: 0.9 },  // 2:49 · golpe tras el quiebre
-    seis:      { file: "assets/audio/seis-am.mp3",         title: "6:00 a.m.",              artist: "Santiago Cruz", startAt: 170.8, endAt: 242.0, volume: 0.9 },  // 2:52 · coro final
-    regreses:  { file: "assets/audio/cuando-regreses.mp3", title: "Cuando regreses",        artist: "Santiago Cruz", startAt: 155.0, endAt: 216.5, volume: 0.9 },  // 2:36 · el pico de la canción
-    credo:     { file: "assets/audio/credo.mp3",           title: "Credo",                  artist: "Santiago Cruz", startAt: 145.8, endAt: 175.5, volume: 0.9 },  // 2:27 · coro final
+    mariposas: { file: "assets/audio/mariposas.mp3",       cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Mariposas en la panza",  artist: "Santiago Cruz", startAt: 177.2, endAt: 224.5, volume: 0.9 },  // 2:58 · entra toda la banda en el coro final
+    cara:      { file: "assets/audio/cara-y-cruz.mp3",     cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Cara y cruz",            artist: "Santiago Cruz", startAt: 155.4, endAt: 213.5, volume: 0.9 },  // 2:36 · último coro
+    quemasda:  { file: "assets/audio/que-mas-da.mp3",      cover: "assets/img/cover-cruce-de-caminos.jpg", title: "¿Qué más da?",           artist: "Santiago Cruz", startAt: 122.8, endAt: 166.0, volume: 0.9 },  // 2:04 · golpe tras el quiebre
+    quedas:    { file: "assets/audio/y-si-te-quedas.mp3",  cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Y si te quedas, ¿qué?",  artist: "Santiago Cruz", startAt: 161.0, endAt: 206.0, volume: 0.9 },  // 2:42 · CANCIÓN ESPECIAL: coro final, antes del fade
+    zapatos:   { file: "assets/audio/en-tus-zapatos.mp3",  cover: "assets/img/cover-cruce-de-caminos.jpg", title: "En tus zapatos",         artist: "Santiago Cruz", startAt: 161.5, endAt: 229.0, volume: 0.9 },  // 2:43 · coro final hasta antes del cierre suave
+    guardia:   { file: "assets/audio/baja-la-guardia.mp3", cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Baja la guardia",        artist: "Santiago Cruz", startAt: 152.1, endAt: 224.0, volume: 0.9 },  // 2:33 · sube la banda tras el puente
+    apesar:    { file: "assets/audio/a-pesar-de-mi.mp3",   cover: "assets/img/cover-cruce-de-caminos.jpg", title: "A pesar de mí",          artist: "Santiago Cruz", startAt: 166.2, endAt: 201.5, volume: 0.9 },  // 2:47 · último coro
+    peor:      { file: "assets/audio/tu-peor-version.mp3", cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Tu peor versión (Mrs. Hyde)", artist: "Santiago Cruz", startAt: 167.8, endAt: 245.0, volume: 0.9 },  // 2:49 · golpe tras el quiebre
+    seis:      { file: "assets/audio/seis-am.mp3",         cover: "assets/img/cover-cruce-de-caminos.jpg", title: "6:00 a.m.",              artist: "Santiago Cruz", startAt: 170.8, endAt: 242.0, volume: 0.9 },  // 2:52 · coro final
+    regreses:  { file: "assets/audio/cuando-regreses.mp3", cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Cuando regreses",        artist: "Santiago Cruz", startAt: 155.0, endAt: 216.5, volume: 0.9 },  // 2:36 · el pico de la canción
+    credo:     { file: "assets/audio/credo.mp3",           cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Credo",                  artist: "Santiago Cruz", startAt: 145.8, endAt: 175.5, volume: 0.9 },  // 2:27 · coro final
   },
 
   /* ---------- 3. VIDEO DE FONDO (opcional) ----------
@@ -147,12 +147,12 @@ window.WRAPPED = {
     question: "¿Cuál crees que cuenta mejor nuestra historia?",
     answer: 1,                       // índice (empezando en 0) de la opción correcta
     answerTrack: "quedas",           // canción que suena al revelar (clave de `tracks`)
-    options: [                       // cover (opcional): sin portada el quiz usa fotos de la pareja
-      { title: "Mariposas en la panza", artist: "Santiago Cruz",
+    options: [                       // cover (opcional): portada de la canción
+      { title: "Mariposas en la panza", artist: "Santiago Cruz", cover: "assets/img/cover-cruce-de-caminos.jpg",
         reaction: "Las mariposas siguen ahí, eso que ni qué 🦋 Pero no, no es esta." },
-      { title: "Y si te quedas, ¿qué?", artist: "Santiago Cruz",
+      { title: "Y si te quedas, ¿qué?", artist: "Santiago Cruz", cover: "assets/img/cover-cruce-de-caminos.jpg",
         reaction: "¡La conoces mejor que nadie! 🥹" },
-      { title: "Cara y cruz",           artist: "Santiago Cruz",
+      { title: "Cara y cruz",           artist: "Santiago Cruz", cover: "assets/img/cover-cruce-de-caminos.jpg",
         reaction: "Casi… contigo siempre me sale cara. Pero hay una que nos queda todavía mejor." },
     ],
     revealKicker: "La canción que elegí para nosotros",
