@@ -26,8 +26,8 @@ window.WRAPPED = {
      enabled:true muestra la etiqueta "Demo" y un enlace "Crea el tuyo" al final. Ponlo en false en el regalo real. */
   demo: { enabled: false, label: "Demo · Rotf Studio", ctaText: "Crea el tuyo con Rotf Studio", ctaUrl: "" },
 
-  /* ---------- 2. CANCIONES (las 11 del cliente, todas de Santiago Cruz; «Y si te quedas, ¿qué?» es la especial: es la canción #1 del quiz y la pista oculta) ----------
-     file: ruta en assets/audio · cover: portada (opcional). Las 11 son del álbum «Cruce de Caminos» (2009), así que todas usan su carátula oficial (iTunes, 600×600) · volume: 0 a 1
+  /* ---------- 2. CANCIONES (las 10 del cliente; «Y si te quedas, ¿qué?» de Santiago Cruz es la especial: es la canción #1 del quiz y la pista oculta) ----------
+     file: ruta en assets/audio · cover: portada (opcional; si falta, la canción funciona igual y el quiz y la tarjeta usan fotos de la pareja). 7 tienen su carátula oficial (iTunes, 600×600); «Entre vos y yo», «Voy a hacerme el loco» y «Dame un cachito» no se encontraron y van sin portada · volume: 0 a 1
      startAt: segundo en que entra la canción (y al que vuelve al repetirse). Aquí es el CLÍMAX de cada una: el coro final tras el
               último quiebre. Está ~1 s antes del golpe para que el fundido de entrada no se coma el primer acorde.
               Se detectó analizando la energía y la repetición de cada audio. Para cambiarlo, pon otro segundo (mm:ss → mm*60+ss).
@@ -35,17 +35,16 @@ window.WRAPPED = {
      Todas las canciones están igualadas a –12 LUFS en su clímax (misma sonoridad entre una y otra; en iPhone el volumen no se puede
      ajustar desde la página, así que se igualó en los archivos). Por eso `volume` es 0.9 en todas. */
   tracks: {
-    mariposas: { file: "assets/audio/mariposas.mp3",       cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Mariposas en la panza",  artist: "Santiago Cruz", startAt: 177.2, endAt: 224.5, volume: 0.9 },  // 2:58 · entra toda la banda en el coro final
-    cara:      { file: "assets/audio/cara-y-cruz.mp3",     cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Cara y cruz",            artist: "Santiago Cruz", startAt: 155.4, endAt: 213.5, volume: 0.9 },  // 2:36 · último coro
-    quemasda:  { file: "assets/audio/que-mas-da.mp3",      cover: "assets/img/cover-cruce-de-caminos.jpg", title: "¿Qué más da?",           artist: "Santiago Cruz", startAt: 122.8, endAt: 166.0, volume: 0.9 },  // 2:04 · golpe tras el quiebre
-    quedas:    { file: "assets/audio/y-si-te-quedas.mp3",  cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Y si te quedas, ¿qué?",  artist: "Santiago Cruz", startAt: 161.0, endAt: 206.0, volume: 0.9 },  // 2:42 · CANCIÓN ESPECIAL: coro final, antes del fade
-    zapatos:   { file: "assets/audio/en-tus-zapatos.mp3",  cover: "assets/img/cover-cruce-de-caminos.jpg", title: "En tus zapatos",         artist: "Santiago Cruz", startAt: 161.5, endAt: 229.0, volume: 0.9 },  // 2:43 · coro final hasta antes del cierre suave
-    guardia:   { file: "assets/audio/baja-la-guardia.mp3", cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Baja la guardia",        artist: "Santiago Cruz", startAt: 152.1, endAt: 224.0, volume: 0.9 },  // 2:33 · sube la banda tras el puente
-    apesar:    { file: "assets/audio/a-pesar-de-mi.mp3",   cover: "assets/img/cover-cruce-de-caminos.jpg", title: "A pesar de mí",          artist: "Santiago Cruz", startAt: 166.2, endAt: 201.5, volume: 0.9 },  // 2:47 · último coro
-    peor:      { file: "assets/audio/tu-peor-version.mp3", cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Tu peor versión (Mrs. Hyde)", artist: "Santiago Cruz", startAt: 167.8, endAt: 245.0, volume: 0.9 },  // 2:49 · golpe tras el quiebre
-    seis:      { file: "assets/audio/seis-am.mp3",         cover: "assets/img/cover-cruce-de-caminos.jpg", title: "6:00 a.m.",              artist: "Santiago Cruz", startAt: 170.8, endAt: 242.0, volume: 0.9 },  // 2:52 · coro final
-    regreses:  { file: "assets/audio/cuando-regreses.mp3", cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Cuando regreses",        artist: "Santiago Cruz", startAt: 155.0, endAt: 216.5, volume: 0.9 },  // 2:36 · el pico de la canción
-    credo:     { file: "assets/audio/credo.mp3",           cover: "assets/img/cover-cruce-de-caminos.jpg", title: "Credo",                  artist: "Santiago Cruz", startAt: 145.8, endAt: 175.5, volume: 0.9 },  // 2:27 · coro final
+    hecha:    { file: "assets/audio/hecha-pa-mi.mp3", cover: "assets/img/cover-hecha.jpg",            title: "Hecha Pa' Mí",            artist: "Grupo Frontera",                startAt: 125.9, endAt: 188.0, volume: 0.9 },  // 2:07 · último coro
+    abrazame: { file: "assets/audio/abrazame-y-besame.mp3", cover: "assets/img/cover-abrazame.jpg",      title: "Abrázame y Bésame",       artist: "Jennifer Peña ft. DJ Kane",     startAt: 181.5, endAt: 238.0, volume: 0.9 },  // 3:02 · coro final
+    cachito:  { file: "assets/audio/dame-un-cachito.mp3",        title: "Dame un cachito",         artist: "Payabrothers",                  startAt: 173.8, endAt: 214.0, volume: 0.9 },  // 2:55 · coro final
+    quedas:   { file: "assets/audio/y-si-te-quedas.mp3", cover: "assets/img/cover-quedas.jpg",         title: "Y si te quedas, ¿qué?",   artist: "Santiago Cruz",                 startAt: 179.0, endAt: 232.0, volume: 0.9 },  // 3:00 · CANCIÓN ESPECIAL: sube toda la banda en el coro final
+    vals:     { file: "assets/audio/el-vals.mp3", cover: "assets/img/cover-vals.jpg",                title: "El Vals",                 artist: "Elías Medina",                  startAt: 150.9, endAt: 220.0, volume: 0.9 },  // 2:32 · golpe tras el quiebre
+    loco:     { file: "assets/audio/voy-a-hacerme-el-loco.mp3",  title: "Voy a hacerme el loco",   artist: "Erick Escobar y Nayo Quintero", startAt: 232.8, endAt: 276.0, volume: 0.9 },  // 3:54 · último coro
+    quiero:   { file: "assets/audio/quiero-estar.mp3", cover: "assets/img/cover-quiero.jpg",           title: "Quiero estar",            artist: "Edgar Oceransky",               startAt: 152.9, endAt: 196.0, volume: 0.9 },  // 2:34 · coro final
+    duelo:    { file: "assets/audio/bienvenido-al-amor.mp3", cover: "assets/img/cover-duelo.jpg",     title: "Bienvenido al amor",      artist: "Duelo",                         startAt: 127.2, endAt: 188.5, volume: 0.9 },  // 2:08 · coro tras el puente
+    entre:    { file: "assets/audio/entre-vos-y-yo.mp3",         title: "Entre vos y yo",          artist: "Los Caligaris",                 startAt: 101.5, endAt: 158.5, volume: 0.9 },  // 1:43 · coro (el archivo tiene cortes después de 2:39)
+    alcance:  { file: "assets/audio/que-me-alcance-la-vida.mp3", cover: "assets/img/cover-alcance.jpg", title: "Que me alcance la vida",  artist: "Sin Bandera",                   startAt: 173.9, endAt: 207.0, volume: 0.9 },  // 2:55 · el último coro, con todo
   },
 
   /* ---------- 3. VIDEO DE FONDO (opcional) ----------
@@ -62,23 +61,23 @@ window.WRAPPED = {
      video / poster: video de fondo de la sección (mp4 H.264 vertical, mudo, de 6 a 12 s; hace bucle solo) y su imagen de portada
                      mientras carga. SOLO se usa con videoBackground: true. Los de ejemplo los genera tools/make_videos.js con las fotos;
                      reemplázalos por los del cliente. "" = esa sección queda con el fondo de siempre.
-     Mantén el orden y los `id` de las secciones (las pantallas de js/app.js los usan). Hay 12 secciones + la pista oculta y 11 canciones:
-     Tiempo y Cifras comparten «Cara y cruz» (la música sigue sin reiniciarse) y «Y si te quedas, ¿qué?» suena al revelar el quiz
-     y en la pista oculta. Las demás suenan una sola vez. */
+     Mantén el orden y los `id` de las secciones (las pantallas de js/app.js los usan). Hay 12 secciones + la pista oculta y 10 canciones:
+     Tiempo y Cifras comparten «Abrázame y Bésame», Final y Resumen comparten «Que me alcance la vida» (la música sigue sin reiniciarse)
+     y «Y si te quedas, ¿qué?» suena al revelar el quiz y en la pista oculta. Las demás suenan una sola vez. */
   sections: [
-    { id: "portada",   name: "Portada",     track: "mariposas", video: "assets/video/portada.mp4",   poster: "assets/video/portada.jpg" },
-    { id: "tiempo",    name: "Tiempo",      track: "cara",       video: "assets/video/tiempo.mp4",    poster: "assets/video/tiempo.jpg" },
-    { id: "cifras",    name: "Cifras",      track: "cara", video: "assets/video/tiempo.mp4",    poster: "assets/video/tiempo.jpg" },
-    { id: "genero",    name: "Género",      track: "quemasda",    video: "assets/video/genero.mp4",    poster: "assets/video/genero.jpg" },
+    { id: "portada",   name: "Portada",     track: "hecha", video: "assets/video/portada.mp4",   poster: "assets/video/portada.jpg" },
+    { id: "tiempo",    name: "Tiempo",      track: "abrazame",       video: "assets/video/tiempo.mp4",    poster: "assets/video/tiempo.jpg" },
+    { id: "cifras",    name: "Cifras",      track: "abrazame", video: "assets/video/tiempo.mp4",    poster: "assets/video/tiempo.jpg" },
+    { id: "genero",    name: "Género",      track: "cachito",    video: "assets/video/genero.mp4",    poster: "assets/video/genero.jpg" },
     { id: "quiz",      name: "Adivina",     track: "quedas",  video: "assets/video/quiz.mp4",      poster: "assets/video/quiz.jpg",
       trackOn: "reveal" /* la canción elegida entra al revelar la respuesta; antes sigue la anterior, más bajita */, bed: 0.4 },
-    { id: "momentos",  name: "Momentos",    track: "zapatos",   video: "assets/video/momentos.mp4",  poster: "assets/video/momentos.jpg" },   // incluye la pila de fotos que se deslizan (`albums`)
-    { id: "fotomaton", name: "Fotomatón",   track: "guardia", video: "assets/video/fotomaton.mp4", poster: "assets/video/fotomaton.jpg" },
-    { id: "persona",   name: "Tu persona",  track: "apesar",   video: "assets/video/persona.mp4",   poster: "assets/video/persona.jpg", duckOnVoice: 0.12 },
-    { id: "alma",      name: "Alma gemela", track: "peor",  video: "",                           poster: "" },
-    { id: "futuro",    name: "Futuro",      track: "seis", video: "assets/video/futuro.mp4",    poster: "assets/video/futuro.jpg" },
-    { id: "final",     name: "Final",       track: "regreses", video: "assets/video/final.mp4",     poster: "assets/video/final.jpg" },
-    { id: "resumen",   name: "Resumen",     track: "credo", video: "assets/video/final.mp4",     poster: "assets/video/final.jpg" },
+    { id: "momentos",  name: "Momentos",    track: "vals",   video: "assets/video/momentos.mp4",  poster: "assets/video/momentos.jpg" },   // incluye la pila de fotos que se deslizan (`albums`)
+    { id: "fotomaton", name: "Fotomatón",   track: "loco", video: "assets/video/fotomaton.mp4", poster: "assets/video/fotomaton.jpg" },
+    { id: "persona",   name: "Tu persona",  track: "quiero",   video: "assets/video/persona.mp4",   poster: "assets/video/persona.jpg", duckOnVoice: 0.12 },
+    { id: "alma",      name: "Alma gemela", track: "duelo",  video: "",                           poster: "" },
+    { id: "futuro",    name: "Futuro",      track: "entre", video: "assets/video/futuro.mp4",    poster: "assets/video/futuro.jpg" },
+    { id: "final",     name: "Final",       track: "alcance", video: "assets/video/final.mp4",     poster: "assets/video/final.jpg" },
+    { id: "resumen",   name: "Resumen",     track: "alcance", video: "assets/video/final.mp4",     poster: "assets/video/final.jpg" },
   ],
 
   /* ---------- 4. PORTADA ---------- */
@@ -112,8 +111,8 @@ window.WRAPPED = {
     items: [
       { lead: "Buen trabajo",    label: "mensajes que nos escribimos",   perDay: 45,   note: "y aún nos faltan cosas por decir" },
       { lead: "Wow wow wow",     label: "risas compartidas",             perDay: 6.2,  note: "las que nos dan sin razón valen doble" },
-      { lead: "Casi sin parar",  label: "canciones de Santiago Cruz",    perDay: 3.1,  note: "cantadas a todo pulmón, aunque desafinemos" },
-      { lead: "Ah, y también",   label: "fotos con nuestro peludito",    perDay: 0.7,  note: "y en todas sale más guapo que nosotros" },
+      { lead: "Casi sin parar",  label: "canciones de Duelo",            perDay: 3.1,  note: "cantadas a todo pulmón, aunque desafinemos" },
+      { lead: "Ah, y también",   label: "fotos con Franky",    perDay: 0.7,  note: "y en todas sale más guapo que nosotros" },
     ],
   },
 
@@ -128,9 +127,9 @@ window.WRAPPED = {
       { title: "Navidad todo el año",          tag: "Luces, esferas y nosotros dos",
         photo: "assets/img/genero-1.jpg",
         memory: "Árboles, escarcha y fotos frente a cualquier decoración que encontramos. Contigo cualquier fecha se siente como Navidad." },
-      { title: "Paseos con nuestro peludito",  tag: "Subgénero: familia de tres",
+      { title: "Paseos con Franky",           tag: "Subgénero: familia de tres",
         photo: "assets/img/genero-2.jpg",
-        memory: "Él en brazos, nosotros sonriendo y la ciudad de fondo. Los mejores planes son los más sencillos, si son contigo (y con él)." },
+        memory: "Franky en brazos, nosotros sonriendo y la ciudad de fondo. Los mejores planes son los más sencillos, si son contigo (y con Franky)." },
       { title: "Selfies de cachetes juntos",   tag: "Siempre caben dos en la foto",
         photo: "assets/img/genero-3.jpg",
         memory: "No importa la luz ni el lugar: basta con juntar los cachetes y sonreír. En todas se nota lo feliz que soy a tu lado." },
@@ -147,13 +146,13 @@ window.WRAPPED = {
     question: "¿Cuál crees que cuenta mejor nuestra historia?",
     answer: 1,                       // índice (empezando en 0) de la opción correcta
     answerTrack: "quedas",           // canción que suena al revelar (clave de `tracks`)
-    options: [                       // cover (opcional): portada de la canción
-      { title: "Mariposas en la panza", artist: "Santiago Cruz", cover: "assets/img/cover-cruce-de-caminos.jpg",
-        reaction: "Las mariposas siguen ahí, eso que ni qué 🦋 Pero no, no es esta." },
-      { title: "Y si te quedas, ¿qué?", artist: "Santiago Cruz", cover: "assets/img/cover-cruce-de-caminos.jpg",
+    options: [                       // cover (opcional): portada de la canción; sin portada el quiz usa fotos de la pareja
+      { title: "Que me alcance la vida", artist: "Sin Bandera", cover: "assets/img/cover-alcance.jpg",
+        reaction: "Casi… y ojalá me alcance la vida contigo. Pero hay una que nos queda todavía mejor." },
+      { title: "Y si te quedas, ¿qué?",  artist: "Santiago Cruz", cover: "assets/img/cover-quedas.jpg",
         reaction: "¡La conoces mejor que nadie! 🥹" },
-      { title: "Cara y cruz",           artist: "Santiago Cruz", cover: "assets/img/cover-cruce-de-caminos.jpg",
-        reaction: "Casi… contigo siempre me sale cara. Pero hay una que nos queda todavía mejor." },
+      { title: "Hecha Pa' Mí",           artist: "Grupo Frontera", cover: "assets/img/cover-hecha.jpg",
+        reaction: "Eso sí eres, hecha pa' mí 😏 Pero no, no es esta." },
     ],
     revealKicker: "La canción que elegí para nosotros",
     revealText: "Porque un día me pregunté «¿y si te quedas, qué?»… y la respuesta fue esta vida tan bonita contigo. Cada vez que suena, me acuerdo de que elegiste quedarte.",
@@ -172,7 +171,7 @@ window.WRAPPED = {
     items: [
       { rank: 1, title: "Bajo el árbol gigante",     sub: "Reproducido 142 veces en mi cabeza",
         media: "assets/img/momento-1.jpg", video: "assets/video/momento-1.mp4", poster: "assets/video/momento-1.jpg", anim: "flip",
-        story: "Mil luces detrás y los tres juntos para la foto. Ningún perrito fue obligado a participar… pero hasta él sabía que era una noche especial." },
+        story: "Mil luces detrás y los tres juntos para la foto. Ningún perrito fue obligado a participar… pero hasta Franky sabía que era una noche especial." },
       { rank: 2, title: "Una noche de fiesta",       sub: "Reproducido 97 veces",
         media: "assets/img/momento-2.jpg", video: "assets/video/momento-2.mp4", poster: "assets/video/momento-2.jpg", anim: "vinyl",
         story: "Globos, brillos y tú tomada de mi brazo. Cualquier celebración es mejor cuando la paso contigo." },
@@ -197,7 +196,7 @@ window.WRAPPED = {
     shareLabel: "Compartir esta historia",
     shareText: "Nuestra foto número uno es «{title}»",   // texto al compartir ({title} = título de la foto #1)
     items: [       // del puesto 5 al 1 (la última es la número uno)
-      { rank: 5, title: "Noche de luces",            sub: "Monterrey",              note: "La miramos en *83* días diferentes.",
+      { rank: 5, title: "Noche de luces",            sub: "Nuevo León",             note: "La miramos en *83* días diferentes.",
         photo: "assets/img/momento-3.jpg",    pos: "50% 30%" },
       { rank: 4, title: "Paseo en familia",          sub: "Los tres de paseo",      note: "Cada vez que la vemos, volvemos a sonreír igual.",
         photo: "assets/img/genero-2.jpg",     pos: "50% 45%" },
@@ -267,12 +266,12 @@ window.WRAPPED = {
     introTitle: "No entres en pánico, pero tienes un alma gemela",
     introSub: "En términos musicales.",
     lead: "Tu alma gemela está cerca de",
-    place: "Monterrey, Nuevo León",
-    lat: 25.6866, lon: -100.3161,      // Monterrey, Nuevo León (centro)
+    place: "García, Nuevo León",
+    lat: 25.8079, lon: -100.5856,      // García, Nuevo León (cabecera municipal)
     facts: [
       { label: "Compatibilidad",       value: "100 %" },
       { label: "Canción favorita",     value: "Y si te quedas, ¿qué?" },
-      { label: "Suele escuchar",       value: "Santiago Cruz en repeat" },
+      { label: "Suele escuchar",       value: "Duelo" },
       { label: "Temporada favorita",   value: "Navidad, contigo" },
     ],
     shareLabel: "Compartir esta historia",
@@ -290,12 +289,12 @@ window.WRAPPED = {
       { id: "navidad", title: "Nuestra próxima Navidad", tag: "Especial navideño · cada diciembre",
         cover: "assets/img/plan-1.jpg",
         invite: "Próximamente: nuestra próxima Navidad",
-        detail: "El árbol, la cena, los regalos y nuestro peludito con su suéter navideño. Y la siguiente, y la siguiente: todas contigo.",
+        detail: "El árbol, la cena, los regalos y Franky con su suéter navideño. Y la siguiente, y la siguiente: todas contigo.",
         short: "Nuestra próxima Navidad" },
       { id: "peli", title: "Cobija, chocolate y película", tag: "Sencillo inédito · sin fecha",
         cover: "assets/img/plan-2.jpg",
         invite: "Próximamente: una tarde de cobija y película",
-        detail: "Chocolate caliente, una película navideña y el peludito en medio de los dos. Tú eliges la peli; yo pongo las palomitas.",
+        detail: "Chocolate caliente, una película navideña y Franky en medio de los dos. Tú eliges la peli; yo pongo las palomitas.",
         short: "Una tarde de cobija y película" },
     ],
   },
@@ -329,7 +328,7 @@ window.WRAPPED = {
       video: "assets/video/mensaje-final.mp4",  // video que se ve al desbloquearla (mudo y en bucle; con sonido propio: videoSound: true)
       videoSound: false,
       poster: "assets/video/mensaje-final.jpg",
-      letter: "Brenda:\n\nY si te quedas, ¿qué? Ya lo sé: si te quedas, todo es mejor.\n\nGracias por otro año de risas, de paseos con nuestro peludito, de fotos frente a cualquier arbolito y de abrazos que lo arreglan todo. Contigo aprendí que la Navidad no es una fecha: es estar a tu lado.\n\nEsta es otra Navidad juntos, y te prometo que la próxima temporada de nuestro Wrapped será todavía mejor.\n\nTe amo. Feliz Navidad.\n\n— Edgar",
+      letter: "Brenda:\n\nY si te quedas, ¿qué? Ya lo sé: si te quedas, todo es mejor.\n\nGracias por otro año de risas, de paseos con Franky, de fotos frente a cualquier arbolito y de abrazos que lo arreglan todo. Contigo aprendí que la Navidad no es una fecha: es estar a tu lado.\n\nEsta es otra Navidad juntos, y te prometo que la próxima temporada de nuestro Wrapped será todavía mejor.\n\nTe amo. Feliz Navidad.\n\n— Edgar",
     },
   },
 };
