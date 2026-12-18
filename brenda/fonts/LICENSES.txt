@@ -1,0 +1,21 @@
+TIPOGRAFÍAS INCLUIDAS · Nuestro Wrapped (Rotf Studio)
+=======================================================
+
+Las cuatro familias se distribuyen bajo la SIL Open Font License, Version 1.1 (OFL).
+Se pueden usar, incluir y redistribuir libremente, también en proyectos comerciales, siempre que
+se conserve este aviso y la licencia. El texto completo de la OFL 1.1 está en LICENSE-Anton.txt
+(es el mismo texto para las cuatro; solo cambia la línea de copyright).
+
+  Unbounded-Variable.woff2   Títulos anchos y pesados (--display)
+    Copyright 2022 The Unbounded Project Authors (https://github.com/googlefonts/unbounded)
+
+  Figtree-Variable.woff2     Texto de apoyo (--body)
+    Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+
+  Archivo-Variable.woff2     Etiquetas pequeñas condensadas
+    Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+
+  Anton-Regular.woff2        Cifras y nombres grandes condensados (paquete y tarjeta coleccionable)
+    Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git)
+
+Los archivos .woff2 provienen de los paquetes web de Fontsource (https://fontsource.org).
