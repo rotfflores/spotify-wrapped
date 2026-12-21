@@ -1,0 +1,213 @@
+{
+  "client": "Laura y Edgar (amigos)",
+  "photos_are_demo_stock": false,
+  "note": "11 fotos enviadas por WhatsApp el 2026-12-21, todas usadas, recortadas al tamaño de cada hueco (crop = x, y, ancho, alto en la foto original). En la de las nochebuenas el gafete quedó fuera del recorte y se desenfocó el texto de la cinta. NO ejecutar tools/download_assets.py ni tools/make_assets.py: traerían las fotos de la demo.",
+  "assets": [
+    {
+      "file": "assets/img/persona.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.58 PM (1).jpeg",
+      "crop": [
+        235,
+        430,
+        420,
+        525
+      ]
+    },
+    {
+      "file": "assets/img/genero-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.56 PM (2).jpeg",
+      "crop": [
+        180,
+        170,
+        1000,
+        1250
+      ]
+    },
+    {
+      "file": "assets/img/genero-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.56 PM (1).jpeg",
+      "crop": [
+        60,
+        330,
+        1000,
+        1250
+      ]
+    },
+    {
+      "file": "assets/img/genero-3.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.57 PM (3).jpeg",
+      "crop": [
+        60,
+        170,
+        800,
+        1000
+      ]
+    },
+    {
+      "file": "assets/img/quiz-intro.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.58 PM.jpeg",
+      "crop": [
+        0,
+        100,
+        900,
+        1125
+      ]
+    },
+    {
+      "file": "assets/img/momento-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.56 PM (1).jpeg",
+      "crop": [
+        250,
+        530,
+        680,
+        850
+      ]
+    },
+    {
+      "file": "assets/img/momento-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.56 PM (2).jpeg",
+      "crop": [
+        370,
+        540,
+        660,
+        825
+      ]
+    },
+    {
+      "file": "assets/img/momento-3.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.57 PM (2).jpeg",
+      "crop": [
+        220,
+        330,
+        800,
+        1000
+      ]
+    },
+    {
+      "file": "assets/img/plan-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.57 PM (5).jpeg",
+      "crop": [
+        0,
+        290,
+        900,
+        900
+      ]
+    },
+    {
+      "file": "assets/img/plan-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.56 PM.jpeg",
+      "crop": [
+        0,
+        0,
+        1040,
+        1040
+      ]
+    },
+    {
+      "file": "assets/img/final-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.57 PM (1).jpeg",
+      "crop": [
+        120,
+        250,
+        1080,
+        1350
+      ]
+    },
+    {
+      "file": "assets/img/final-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.57 PM (4).jpeg",
+      "crop": [
+        130,
+        300,
+        960,
+        1200
+      ]
+    },
+    {
+      "file": "assets/img/video-poster.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.57 PM (5).jpeg",
+      "crop": [
+        0,
+        240,
+        900,
+        1125
+      ]
+    },
+    {
+      "file": "assets/img/fotomaton-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.57 PM (1).jpeg",
+      "crop": [
+        220,
+        475,
+        980,
+        735
+      ]
+    },
+    {
+      "file": "assets/img/fotomaton-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.56 PM.jpeg",
+      "crop": [
+        0,
+        10,
+        1200,
+        900
+      ]
+    },
+    {
+      "file": "assets/img/fotomaton-3.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.57 PM.jpeg",
+      "crop": [
+        200,
+        440,
+        1000,
+        750
+      ]
+    },
+    {
+      "file": "assets/img/fotomaton-4.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 1.33.57 PM (2).jpeg",
+      "crop": [
+        330,
+        500,
+        620,
+        465
+      ]
+    },
+    {
+      "file": "assets/img/cover-heart.jpg",
+      "source": "Carátula de iTunes (600×600): Céline Dion · Let's Talk About Love (1997)"
+    },
+    {
+      "file": "assets/img/cover-km.jpg",
+      "source": "Carátula de iTunes (600×600): Los Caligaris · Veinticirco La Gira (2022); la del disco original (No Es Lo Que Parece) muestra una seña grosera y no se usó"
+    },
+    {
+      "file": "assets/img/cover-mana.jpg",
+      "source": "Carátula de iTunes (600×600): Maná · ¿Dónde Jugarán los Niños? (1992)"
+    },
+    {
+      "file": "assets/img/cover-todo.jpg",
+      "source": "Carátula de iTunes (600×600): Lenin Ramírez · Reinicio (2024)"
+    },
+    {
+      "file": "assets/img/cover-love.jpg",
+      "source": "Carátula de iTunes (600×600): Zoé · Rocanlover"
+    },
+    {
+      "file": "assets/img/cover-ubago.jpg",
+      "source": "Carátula de iTunes (600×600): Alex Ubago · Fantasía o Realidad"
+    },
+    {
+      "file": "assets/img/cover-quiero.jpg",
+      "source": "Carátula de iTunes (600×600): Bratty · Delusión (2019)"
+    },
+    {
+      "file": "assets/img/cover-noche.jpg",
+      "source": "Carátula de iTunes (600×600): Elefante · Lo Que Andábamos Buscando"
+    },
+    {
+      "file": "assets/img/cover-cuidate.jpg",
+      "source": "Carátula de iTunes (600×600): La Oreja de Van Gogh · El Viaje de Copperpot (2000)"
+    }
+  ]
+}
