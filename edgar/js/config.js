@@ -35,11 +35,11 @@ window.WRAPPED = {
      Todas las canciones están igualadas a –12 LUFS en su clímax (misma sonoridad entre una y otra; en iPhone el volumen no se puede
      ajustar desde la página, así que se igualó en los archivos). Por eso `volume` es 0.9 en todas. */
   tracks: {
-    km:      { file: "assets/audio/kilometros-sin-bandera.mp3", cover: "assets/img/cover-km.jpg", title: "Kilómetros", artist: "Sin Bandera", startAt: 142.2, endAt: 203.0, volume: 0.9 },  // 2:22 · vuelve todo tras el quiebre y sigue el último coro (en el final del regalo entra por otro coro: ver `sections`)
+    km:      { file: "assets/audio/kilometros-sin-bandera.mp3", cover: "assets/img/cover-km.jpg?v=3", title: "Kilómetros", artist: "Sin Bandera", startAt: 142.2, endAt: 203.0, volume: 0.9 },  // 2:22 · vuelve todo tras el quiebre y sigue el último coro (en el final del regalo entra por otro coro: ver `sections`)
     mana:    { file: "assets/audio/oye-mi-amor.mp3", cover: "assets/img/cover-mana.jpg", title: "Oye Mi Amor", artist: "Maná", startAt: 170.9, endAt: 247.5, volume: 0.9 },  // 2:52 · golpe tras la pausa y todo el final
     noche:   { file: "assets/audio/de-la-noche-a-la-manana.mp3", cover: "assets/img/cover-noche.jpg", title: "De la Noche a la Mañana", artist: "Elefante", startAt: 190.4, endAt: 252.0, volume: 0.9 },  // 3:11 · tramo final (el archivo acaba con 10 s de silencio)
     heart:   { file: "assets/audio/my-heart-will-go-on.mp3", cover: "assets/img/cover-heart.jpg", title: "My Heart Will Go On", artist: "Céline Dion", startAt: 202.6, endAt: 246.8, volume: 0.9 },  // 3:24 · CANCIÓN ESPECIAL: último coro tras el cambio de tono
-    quiero:  { file: "assets/audio/quiero-estar-estramboticos.mp3", cover: "assets/img/cover-quiero.jpg", title: "Quiero Estar", artist: "Los Estrambóticos", startAt: 120.9, endAt: 227.0, volume: 0.9 },  // 2:02 · coro fuerte y todo el tramo final
+    quiero:  { file: "assets/audio/quiero-estar-estramboticos.mp3", cover: "assets/img/cover-quiero.jpg?v=3", title: "Quiero Estar", artist: "Los Estrambóticos", startAt: 120.9, endAt: 227.0, volume: 0.9 },  // 2:02 · coro fuerte y todo el tramo final
     ubago:   { file: "assets/audio/aunque-no-te-pueda-ver.mp3", cover: "assets/img/cover-ubago.jpg", title: "Aunque No Te Pueda Ver", artist: "Alex Ubago", startAt: 170.0, endAt: 230.0, volume: 0.9 },  // 2:51 · coro final
     love:    { file: "assets/audio/love.mp3", cover: "assets/img/cover-love.jpg", title: "Love", artist: "Zoé", startAt: 160.4, endAt: 207.5, volume: 0.9 },  // 2:41 · tramo final con toda la banda
     todo:    { file: "assets/audio/todo-lo-fue.mp3", cover: "assets/img/cover-todo.jpg", title: "Todo Lo Fue", artist: "Lenin Ramírez", startAt: 140.2, endAt: 178.0, volume: 0.9 },  // 2:21 · último coro tras el quiebre
@@ -145,7 +145,7 @@ window.WRAPPED = {
     answer: 1,                       // índice (empezando en 0) de la opción correcta
     answerTrack: "heart",            // canción que suena al revelar (clave de `tracks`)
     options: [                       // cover (opcional): portada de la canción; sin portada el quiz usa las fotos
-      { title: "Kilómetros", artist: "Sin Bandera", cover: "assets/img/cover-km.jpg",
+      { title: "Kilómetros", artist: "Sin Bandera", cover: "assets/img/cover-km.jpg?v=3",
         reaction: "Casi… los que hagan falta por ti. Pero hay otra que nos queda todavía mejor." },
       { title: "My Heart Will Go On", artist: "Céline Dion", cover: "assets/img/cover-heart.jpg",
         reaction: "¡Claro que sí! Después de ese paseo, no podía ser otra 🚢" },
