@@ -1,0 +1,115 @@
+{
+  "client": "Lu y Frani",
+  "photos_are_demo_stock": false,
+  "note": "10 fotos de la pareja enviadas por WhatsApp el 2026-12-21; se usaron 8, recortadas al tamaño de cada hueco (algunas en dos o tres huecos con otro recorte). Sin usar: «11.57.28 AM (2)» (selfie con el texto LOVE encima de las caras) y «11.57.28 AM (5)» (tira de fotomatón con logos de Face Place / Photo Studio Deluxe en todo el fondo). NO ejecutar tools/download_assets.py ni tools/make_assets.py: traerían las fotos de la demo.",
+  "assets": [
+    {
+      "file": "assets/img/persona.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.27 AM (1).jpeg"
+    },
+    {
+      "file": "assets/img/genero-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.27 AM.jpeg"
+    },
+    {
+      "file": "assets/img/genero-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.27 AM (2).jpeg"
+    },
+    {
+      "file": "assets/img/genero-3.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.28 AM.jpeg"
+    },
+    {
+      "file": "assets/img/quiz-intro.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.27 AM.jpeg"
+    },
+    {
+      "file": "assets/img/momento-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.28 AM (3).jpeg"
+    },
+    {
+      "file": "assets/img/momento-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.27 AM (3).jpeg"
+    },
+    {
+      "file": "assets/img/momento-3.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.28 AM (1).jpeg"
+    },
+    {
+      "file": "assets/img/plan-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.28 AM (4).jpeg"
+    },
+    {
+      "file": "assets/img/plan-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.27 AM.jpeg"
+    },
+    {
+      "file": "assets/img/final-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.28 AM (3).jpeg"
+    },
+    {
+      "file": "assets/img/final-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.27 AM (3).jpeg"
+    },
+    {
+      "file": "assets/img/video-poster.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.27 AM (2).jpeg"
+    },
+    {
+      "file": "assets/img/fotomaton-1.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.28 AM (4).jpeg"
+    },
+    {
+      "file": "assets/img/fotomaton-2.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.28 AM (3).jpeg"
+    },
+    {
+      "file": "assets/img/fotomaton-3.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.27 AM (3).jpeg"
+    },
+    {
+      "file": "assets/img/fotomaton-4.jpg",
+      "source": "WhatsApp Image 2026-12-21 at 11.57.28 AM (1).jpeg"
+    },
+    {
+      "file": "assets/img/cover-inarow.jpg",
+      "source": "Carátula de iTunes (600×600): Álvaro Díaz · OMAKASE (2026)"
+    },
+    {
+      "file": "assets/img/cover-super.jpg",
+      "source": "Carátula de iTunes (600×600): Picus · SÚPER ULTRA MEGA - Single (2023)"
+    },
+    {
+      "file": "assets/img/cover-gone.jpg",
+      "source": "Carátula de iTunes (600×600): Phillip Phillips · The World from the Side of the Moon (2012)"
+    },
+    {
+      "file": "assets/img/cover-mantecado.jpg",
+      "source": "Carátula de iTunes (600×600): Álvaro Díaz · San Juan Grand Prix (2016)"
+    },
+    {
+      "file": "assets/img/cover-esporti.jpg",
+      "source": "Carátula de iTunes (600×600): Juanes · Un Día Normal (2002)"
+    },
+    {
+      "file": "assets/img/cover-ogblack.jpg",
+      "source": "Carátula de iTunes (600×600): Álvaro Díaz & Randy · Felicilandia (2021)"
+    },
+    {
+      "file": "assets/img/cover-uno.jpg",
+      "source": "Carátula de iTunes (600×600): Benny Ibarra · Cielo (2001)"
+    },
+    {
+      "file": "assets/img/cover-ese.jpg",
+      "source": "Carátula de iTunes (600×600): Caztro · Ese No Sé Qué - Single (2020)"
+    },
+    {
+      "file": "assets/img/cover-juno.jpg",
+      "source": "Carátula de iTunes (600×600): Sabrina Carpenter · Short n' Sweet (2024)"
+    },
+    {
+      "file": "assets/img/cover-paper.jpg",
+      "source": "Carátula de iTunes (600×600): Taylor Swift · Lover (2019)"
+    }
+  ]
+}

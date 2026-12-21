@@ -1,0 +1,7 @@
+Aquí va la nota de voz del regalo (mp3, m4a, ogg o wav).
+
+Después abre js/config.js y escribe su ruta en person.voice, por ejemplo:
+  voice: "assets/voice/nota-de-voz.mp3"
+
+Mientras person.voice esté vacío, la página muestra una animación de ejemplo
+(dura person.fallbackSeconds segundos) y luego la dedicatoria.
