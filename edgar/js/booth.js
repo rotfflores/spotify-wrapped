@@ -80,8 +80,9 @@
       y += ph + gap + 24;
     }
     // pie
-    const names = b.names || `${WR.to} & ${WR.from}`;
     x.fillStyle = "#fff"; x.textAlign = "center";
+    if (b.onlyPhrase) { x.font = "900 40px Figtree, Unbounded, sans-serif"; wrapText(x, b.phrase, W / 2, y + 48, 540, 46); return c; }
+    const names = b.names || `${WR.to} & ${WR.from}`;
     x.font = "900 40px Figtree, Unbounded, sans-serif"; x.fillText(names, W / 2, y + 10);
     x.font = "800 22px Figtree, Unbounded, sans-serif"; x.globalAlpha = 0.9;
     if ("letterSpacing" in x) x.letterSpacing = "4px";

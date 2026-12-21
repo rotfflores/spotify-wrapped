@@ -7,7 +7,7 @@
    - `tracks`: catálogo de canciones (archivo, portada, título, artista, desde qué segundo suena)
    - `sections[].track`: QUÉ canción suena en cada sección (cámbiala aquí). Nunca hay silencio: si una canción falla, sigue la anterior.
    - `moments.items[n].video` y `final.hidden.video`: videos de los recuerdos y del mensaje final. `videoBackground` + `sections[].video`: video de fondo por sección (opcional)
-   - `albums`: fotos que se deslizan como álbumes (de la #5 a la #1; son la primera pantalla de «Nuestros momentos en repetición») · `soul`: «amistad gemela», un globo que gira hasta una ciudad (lat/lon)
+   - `albums`: fotos que se deslizan como álbumes (de la #5 a la #1; son la primera pantalla de «Nuestros momentos en repetición») · `soul`: «persona especial», un globo que gira hasta una ciudad (lat/lon)
    - Textos de cada pantalla, fotos, nota de voz, quiz, planes y carta final
    Si un archivo no existe, la experiencia sigue sin errores.
    Las cifras y rankings son recursos narrativos personalizados, no estadísticas reales de Spotify.
@@ -26,8 +26,8 @@ window.WRAPPED = {
      enabled:true muestra la etiqueta "Demo" y un enlace "Crea el tuyo" al final. Ponlo en false en el regalo real. */
   demo: { enabled: false, label: "Demo · Rotf Studio", ctaText: "Crea el tuyo con Rotf Studio", ctaUrl: "" },
 
-  /* ---------- 2. CANCIONES (las 9 del cliente; «My Heart Will Go On» de Céline Dion es la especial: es la canción #1 del quiz y la pista oculta) ----------
-     file: ruta en assets/audio · cover: portada (opcional; si falta, la canción funciona igual y el quiz y la tarjeta usan las fotos). Las 9 tienen su carátula oficial (iTunes, 600×600) · volume: 0 a 1
+  /* ---------- 2. CANCIONES (8 de las 9 del cliente; falta «Arrullo de Estrellas» de Zoé, que irá en `momentos` cuando llegue su mp3; «My Heart Will Go On» de Céline Dion es la especial: es la canción #1 del quiz y la pista oculta) ----------
+     file: ruta en assets/audio · cover: portada (opcional; si falta, la canción funciona igual y el quiz y la tarjeta usan las fotos). Las 8 tienen su carátula oficial (iTunes, 600×600) · volume: 0 a 1
      startAt: segundo en que entra la canción (y al que vuelve al repetirse). Aquí es el CLÍMAX de cada una: el coro final tras el
               último quiebre. Está ~1 s antes del golpe para que el fundido de entrada no se coma el primer acorde.
               Se detectó analizando la energía y la repetición de cada audio. Para cambiarlo, pon otro segundo (mm:ss → mm*60+ss).
@@ -35,12 +35,11 @@ window.WRAPPED = {
      Todas las canciones están igualadas a –12 LUFS en su clímax (misma sonoridad entre una y otra; en iPhone el volumen no se puede
      ajustar desde la página, así que se igualó en los archivos). Por eso `volume` es 0.9 en todas. */
   tracks: {
-    km:      { file: "assets/audio/kilometros.mp3", cover: "assets/img/cover-km.jpg", title: "Kilómetros", artist: "Los Caligaris", startAt: 127.6, endAt: 183.5, volume: 0.9 },  // 2:08 · último coro (en el final del regalo vuelve desde otro coro: ver `sections`)
+    km:      { file: "assets/audio/kilometros-sin-bandera.mp3", cover: "assets/img/cover-km.jpg", title: "Kilómetros", artist: "Sin Bandera", startAt: 142.2, endAt: 203.0, volume: 0.9 },  // 2:22 · vuelve todo tras el quiebre y sigue el último coro (en el final del regalo entra por otro coro: ver `sections`)
     mana:    { file: "assets/audio/oye-mi-amor.mp3", cover: "assets/img/cover-mana.jpg", title: "Oye Mi Amor", artist: "Maná", startAt: 170.9, endAt: 247.5, volume: 0.9 },  // 2:52 · golpe tras la pausa y todo el final
     noche:   { file: "assets/audio/de-la-noche-a-la-manana.mp3", cover: "assets/img/cover-noche.jpg", title: "De la Noche a la Mañana", artist: "Elefante", startAt: 190.4, endAt: 252.0, volume: 0.9 },  // 3:11 · tramo final (el archivo acaba con 10 s de silencio)
     heart:   { file: "assets/audio/my-heart-will-go-on.mp3", cover: "assets/img/cover-heart.jpg", title: "My Heart Will Go On", artist: "Céline Dion", startAt: 202.6, endAt: 246.8, volume: 0.9 },  // 3:24 · CANCIÓN ESPECIAL: último coro tras el cambio de tono
-    cuidate: { file: "assets/audio/cuidate.mp3", cover: "assets/img/cover-cuidate.jpg", title: "Cuídate", artist: "La Oreja de Van Gogh", startAt: 134.8, endAt: 168.5, volume: 0.9 },  // 2:16 · coro final
-    quiero:  { file: "assets/audio/quiero-estar.mp3", cover: "assets/img/cover-quiero.jpg", title: "Quiero Estar", artist: "BRATTY", startAt: 120.9, endAt: 152.5, volume: 0.9 },  // 2:02 · último coro (después baja mucho)
+    quiero:  { file: "assets/audio/quiero-estar-estramboticos.mp3", cover: "assets/img/cover-quiero.jpg", title: "Quiero Estar", artist: "Los Estrambóticos", startAt: 120.9, endAt: 227.0, volume: 0.9 },  // 2:02 · coro fuerte y todo el tramo final
     ubago:   { file: "assets/audio/aunque-no-te-pueda-ver.mp3", cover: "assets/img/cover-ubago.jpg", title: "Aunque No Te Pueda Ver", artist: "Alex Ubago", startAt: 170.0, endAt: 230.0, volume: 0.9 },  // 2:51 · coro final
     love:    { file: "assets/audio/love.mp3", cover: "assets/img/cover-love.jpg", title: "Love", artist: "Zoé", startAt: 160.4, endAt: 207.5, volume: 0.9 },  // 2:41 · tramo final con toda la banda
     todo:    { file: "assets/audio/todo-lo-fue.mp3", cover: "assets/img/cover-todo.jpg", title: "Todo Lo Fue", artist: "Lenin Ramírez", startAt: 140.2, endAt: 178.0, volume: 0.9 },  // 2:21 · último coro tras el quiebre
@@ -60,8 +59,8 @@ window.WRAPPED = {
      video / poster: video de fondo de la sección (mp4 H.264 vertical, mudo, de 6 a 12 s; hace bucle solo) y su imagen de portada
                      mientras carga. SOLO se usa con videoBackground: true. Los de ejemplo los genera tools/make_videos.js con las fotos;
                      reemplázalos por los del cliente. "" = esa sección queda con el fondo de siempre.
-     Mantén el orden y los `id` de las secciones (las pantallas de js/app.js los usan). Hay 12 secciones + la pista oculta y 9 canciones:
-     Tiempo y Cifras comparten «Oye Mi Amor»; «My Heart Will Go On» suena al revelar el quiz y en la pista oculta; y «Kilómetros»
+     Mantén el orden y los `id` de las secciones (las pantallas de js/app.js los usan). Hay 12 secciones + la pista oculta y 8 canciones:
+     Tiempo y Cifras comparten «Oye Mi Amor»; Momentos y Fotomatón, «Quiero Estar» (Momentos espera «Arrullo de Estrellas»); «My Heart Will Go On» suena al revelar el quiz y en la pista oculta; y «Kilómetros»
      se repite: abre en la portada y vuelve en Final y Resumen, entrando por otro coro (`startAt`). Las demás suenan una sola vez. */
   sections: [
     { id: "portada",   name: "Portada",     track: "km", video: "assets/video/portada.mp4",   poster: "assets/video/portada.jpg" },
@@ -70,28 +69,29 @@ window.WRAPPED = {
     { id: "genero",    name: "Género",      track: "noche", video: "assets/video/genero.mp4",    poster: "assets/video/genero.jpg" },
     { id: "quiz",      name: "Adivina",     track: "heart", video: "assets/video/quiz.mp4",      poster: "assets/video/quiz.jpg",
       trackOn: "reveal" /* la canción elegida entra al revelar la respuesta; antes sigue la anterior, más bajita */, bed: 0.4 },
-    { id: "momentos",  name: "Momentos",    track: "cuidate", video: "assets/video/momentos.mp4",  poster: "assets/video/momentos.jpg" },   // incluye la pila de fotos que se deslizan (`albums`)
+    { id: "momentos",  name: "Momentos",    track: "quiero", video: "assets/video/momentos.mp4",  poster: "assets/video/momentos.jpg" },   // incluye la pila de fotos que se deslizan (`albums`)
     { id: "fotomaton", name: "Fotomatón",   track: "quiero", video: "assets/video/fotomaton.mp4", poster: "assets/video/fotomaton.jpg" },
     { id: "persona",   name: "Tu persona",  track: "ubago", video: "assets/video/persona.mp4",   poster: "assets/video/persona.jpg", duckOnVoice: 0.12 },
-    { id: "alma",      name: "Amistad gemela", track: "love", video: "",                           poster: "" },
+    { id: "alma",      name: "Persona especial", track: "love", video: "",                           poster: "" },
     { id: "futuro",    name: "Futuro",      track: "todo", video: "assets/video/futuro.mp4",    poster: "assets/video/futuro.jpg" },
-    { id: "final",     name: "Final",       track: "km", startAt: 57.6, video: "assets/video/final.mp4",     poster: "assets/video/final.jpg" },
-    { id: "resumen",   name: "Resumen",     track: "km", startAt: 57.6, video: "assets/video/final.mp4",     poster: "assets/video/final.jpg" },
+    { id: "final",     name: "Final",       track: "km", startAt: 111.8, video: "assets/video/final.mp4",     poster: "assets/video/final.jpg" },
+    { id: "resumen",   name: "Resumen",     track: "km", startAt: 111.8, video: "assets/video/final.mp4",     poster: "assets/video/final.jpg" },
   ],
 
   /* ---------- 4. PORTADA ---------- */
   cover: {
-    gateTitle: "Un regalo para\nuna amistad especial",
+    gateTitle: "Un regalo para ti,\nmuy especial",
+    gateFrom: "De tu siempre bonita: Laura",
     gateButton: "Comenzar experiencia",
     gateHint: "Con sonido 🔊 · desliza hacia abajo para avanzar",
     prepText: "Prepárate",
     kicker: "Pensaste que ya habías visto tu Wrapped…",
-    title: "pero faltaba el de nuestra amistad",
+    title: "pero faltaba lo de nuestra gran historia",
     button: "Descubrir nuestro Wrapped",
   },
 
   /* ---------- 5. NUESTRO TIEMPO (estadísticas narrativas) ----------
-     Este regalo celebra una AMISTAD (no es de pareja). Se conocieron en mayo de 2024 y no se sabe el día, por eso:
+     Este regalo es para una PERSONA ESPECIAL (Laura pidió quitar «amistad» de los textos). Se conocieron en mayo de 2024 y no se sabe el día, por eso:
      · showDay:false → la pantalla de fecha dice «Mayo de 2024», sin día
      · since: 31 de mayo de 2024 (el último día del mes) → «más de N días» es cierto sea cual sea el día exacto. Crece solo.
        Si Laura da el día, ponlo en `since`, quita showDay y cambia «más de».
@@ -104,7 +104,7 @@ window.WRAPPED = {
     photo: "assets/img/genero-1.jpg",
     startKicker: "Nos conocimos en",
     daysKicker: "Desde entonces van más de",
-    daysUnit: "días de amistad",
+    daysUnit: "días de conocernos",
     daysNote: "Son más de {weeks} semanas de pláticas, paseos y buenas canciones.",
     items: [
       { lead: "Buen trabajo",    label: "mensajes que nos escribimos",   perDay: 18,   note: "y todavía nos queda mucho por platicar" },
@@ -117,7 +117,7 @@ window.WRAPPED = {
   /* ---------- 6. EL GÉNERO QUE DEFINIÓ NUESTRO AÑO ---------- */
   genre: {
     introKicker: "Tu año sonó a…",
-    introTitle: "El género que definió nuestra amistad",
+    introTitle: "El género que definió nuestra historia",
     introPhoto: "assets/img/genero-1.jpg",
     heading: "Nuestros top géneros",
     hint: "Toca cada uno para abrir el recuerdo",
@@ -141,18 +141,18 @@ window.WRAPPED = {
     introText: "Entre todas las que escuchamos, una se destacó sobre las demás. Vamos con esa cuenta regresiva.",
     wallText: "¿Cuál será?",
     introPhoto: "assets/img/quiz-intro.jpg",
-    question: "¿Cuál crees que cuenta mejor nuestra amistad?",
+    question: "¿Cuál crees que cuenta mejor nuestra historia?",
     answer: 1,                       // índice (empezando en 0) de la opción correcta
     answerTrack: "heart",            // canción que suena al revelar (clave de `tracks`)
     options: [                       // cover (opcional): portada de la canción; sin portada el quiz usa las fotos
-      { title: "Kilómetros", artist: "Los Caligaris", cover: "assets/img/cover-km.jpg",
-        reaction: "Casi… los que hagan falta por una buena amistad. Pero hay otra que nos queda todavía mejor." },
+      { title: "Kilómetros", artist: "Sin Bandera", cover: "assets/img/cover-km.jpg",
+        reaction: "Casi… los que hagan falta por ti. Pero hay otra que nos queda todavía mejor." },
       { title: "My Heart Will Go On", artist: "Céline Dion", cover: "assets/img/cover-heart.jpg",
         reaction: "¡Claro que sí! Después de ese paseo, no podía ser otra 🚢" },
       { title: "Oye Mi Amor", artist: "Maná", cover: "assets/img/cover-mana.jpg",
         reaction: "Esa la cantamos a todo volumen 🎤 Pero no, no es esta." },
     ],
-    revealKicker: "La canción que elegí para nuestra amistad",
+    revealKicker: "Una canción que elegí para el recuerdo",
     revealText: "Porque hay paseos que se quedan con su propia banda sonora. Cada vez que suena me acuerdo del barco, de la gran escalera y de lo bien que la pasamos.",
     wrongPrefix: "",                 // texto opcional antes de la reacción
   },
@@ -172,7 +172,7 @@ window.WRAPPED = {
         story: "Teníamos el barco, el atardecer y el salvavidas. Solo faltaba la orquesta… y para eso está esta canción." },
       { rank: 2, title: "La gran escalera",           sub: "Reproducido 97 veces",
         media: "assets/img/momento-2.jpg", video: "assets/video/momento-2.mp4", poster: "assets/video/momento-2.jpg", anim: "vinyl",
-        story: "Una foto muy elegante para dos amigos que no paraban de platicar. De esas que uno guarda con cariño." },
+        story: "Una foto muy elegante para dos personas que no paraban de platicar. De esas que uno guarda con mucho cariño y admiración." },
       { rank: 3, title: "Cuidado con la cabeza",      sub: "Reproducido 63 veces",
         media: "assets/img/momento-3.jpg", video: "assets/video/momento-3.mp4", poster: "assets/video/momento-3.jpg", anim: "drop",
         story: "El letrero lo decía muy claro y aun así nos detuvimos ahí a posar. Bienvenidos a bordo." },
@@ -202,7 +202,7 @@ window.WRAPPED = {
         photo: "assets/img/plan-2.jpg",       pos: "50% 50%" },
       { rank: 2, title: "Capitanes a bordo",         sub: "En la proa",             note: "La abrimos en las primeras horas después de tomarla.",
         photo: "assets/img/momento-1.jpg",    pos: "50% 15%" },
-      { rank: 1, title: "Amigos en cubierta",        sub: "Nuestra foto favorita",  note: "La miramos durante *225* minutos.",
+      { rank: 1, title: "En cubierta",        sub: "Nuestra foto favorita",  note: "La miramos durante *225* minutos.",
         photo: "assets/img/final-1.jpg",      pos: "50% 60%" },
     ],
   },
@@ -229,21 +229,22 @@ window.WRAPPED = {
       "assets/img/fotomaton-3.jpg",
       "assets/img/fotomaton-4.jpg",
     ],
-    phrase: "Amigos especiales, recuerdos especiales",
+    phrase: "Recuerdos memorables",
+    onlyPhrase: true,                // el pie de la tira lleva solo la frase (sin nombres ni fecha)
     names: "",                       // vacío = "Edgar & Laura" (to & from)
     stripColors: { top: "#ff4f9a", bottom: "#7b4dff", paper: "#fff7ee", ink: "#1a1030" },
   },
 
   /* ---------- 10. TU PERSONA MÁS ESCUCHADA (nota de voz) ---------- */
   person: {
-    kicker: "Este año hubo alguien con quien siempre dio gusto platicar…",
+    kicker: "Este año hubo alguien con quien me gustó estar y platicar…",
     voiceNote: false,        // false = sin nota de voz: la tarjeta no tiene botón de reproducir y al tocarla muestra la dedicatoria
-    packTitle: "Amistad\nmuy\nespecial",       // texto grande del paquete de tarjetas
+    packTitle: "Persona\nmuy\nespecial",       // texto grande del paquete de tarjetas
     packSub: "Paquete de tarjetas coleccionables",
     packHint: "Toca para abrir *crujidos*",
     card: {                                        // la tarjeta coleccionable (nombre vacío = el de `to`)
       name: "",
-      top: "Amistad más escuchada",
+      top: "Persona más escuchada",
       statL: { label: "% de buena compañía", value: "100%" },
       statR: { label: "Pláticas reproducidas", value: "1,000,000" },
       number: "N.º 1",
@@ -253,17 +254,17 @@ window.WRAPPED = {
     voice: "",   // ← nota de voz opcional, p. ej. "assets/voice/nota-de-voz.mp3" (y voiceNote: true)
     fallbackSeconds: 9,                      // si no hay archivo, la animación dura esto
     dedicationTitle: "Para ti, con mucho cariño",
-    dedication: "Edgar, qué gusto haberte conocido. Gracias por escuchar, por los paseos y por estar siempre con buena cara. Amistades como la tuya se encuentran pocas veces, y yo valoro mucho la nuestra.",
+    dedication: "Edgar, qué gusto haberte conocido. Gracias por escuchar, por los paseos y por estar siempre con buena cara. Personas como tú se encuentran pocas veces, y yo te valoro mucho.",
     signature: "— Laura",
   },
 
-  /* ---------- 10b. AMISTAD GEMELA (globo que gira hasta un lugar) ----------
-     En la plantilla es «alma gemela»; aquí se adaptó a amistad. Un globo en «mapa de calor» gira por el mundo → «Tu amistad gemela está
+  /* ---------- 10b. PERSONA ESPECIAL (globo que gira hasta un lugar) ----------
+     En la plantilla es «alma gemela»; aquí es «tu persona especial». Un globo en «mapa de calor» gira por el mundo → «Tu persona especial está
      cerca de…» con el lugar y cuatro datos. Es un recurso narrativo: place + lat/lon en grados (el globo aterriza ahí). */
   soul: {
-    introTitle: "No entres en pánico, pero tienes una amistad gemela",
+    introTitle: "No entres en pánico, pero tienes a una persona que te quiere y es muy compatible contigo",
     introSub: "En términos musicales.",
-    lead: "Tu amistad gemela está cerca de",
+    lead: "Tu persona especial está cerca de",
     place: "Coyoacán, Ciudad de México",
     lat: 19.3500, lon: -99.1621,      // Coyoacán, CDMX (centro)
     facts: [
@@ -273,7 +274,7 @@ window.WRAPPED = {
       { label: "Llegó a tu vida",      value: "{since}" },
     ],
     shareLabel: "Compartir esta historia",
-    shareText: "Mi amistad gemela musical está cerca de {place}",
+    shareText: "Mi persona especial está cerca de {place}",
   },
 
   /* ---------- 11. LO QUE TODAVÍA NO HEMOS ESCUCHADO ---------- */
@@ -303,19 +304,20 @@ window.WRAPPED = {
     yearText: "Nuestro Wrapped",
     ufTitle: "Uf, qué año",
     ufText: "Ahora disfruta de tu momento de gloria.",
-    kicker: "Nuestra amistad en música",
+    kicker: "Nuestra historia en música",
     title: "Nuestro Wrapped",
     summary: [                        // {days} {genre} {song} {plan} se rellenan solos
-      "Días de amistad: más de {days}",
+      "Días de conocernos: más de {days}",
       "Tu género del año: {genre}",
       "Nuestra canción #1: {song}",
       "Próximo estreno: {plan}",
     ],
-    closing: "Gracias por una amistad tan especial.",
+    closing: "Gracias por tantos recuerdos especiales.",
     cardsHint: "Desliza para descubrir más…",
     endTitle: "Todavía falta una pista",
     endText: "Hay una canción oculta que solo escucha quien llegó hasta el final.",
     photos: ["assets/img/final-1.jpg", "assets/img/final-2.jpg"],
+    stripTitle: "Recuerdos especiales",   // texto de la tarjeta de la tira en el resumen
     downloadLabel: "Descargar portada",
     shareLabel: "Compartir",
     restartLabel: "Volver a empezar",
@@ -326,7 +328,7 @@ window.WRAPPED = {
       video: "assets/video/mensaje-final.mp4",  // video que se ve al desbloquearla (mudo y en bucle; con sonido propio: videoSound: true)
       videoSound: false,
       poster: "assets/video/mensaje-final.jpg",
-      letter: "Edgar:\n\nEn mayo de 2024 la vida me presentó a alguien muy especial, y desde entonces tengo una gran amistad que cuidar.\n\nGracias por los paseos, por las pláticas, por las fotos en el barco y por todas las risas que no salieron en ninguna foto.\n\nQuise hacerte este regalo para decirte algo sencillo: tu amistad vale mucho para mí, y me da mucho gusto que estés en mi vida.\n\nQue vengan más canciones, más paseos y más historias que contar.\n\nCon mucho cariño,\n\n— Laura",
+      letter: "Edgar:\n\nEn mayo de 2024 la vida me presentó a alguien muy especial, y desde entonces siempre tendrás a alguien con quien contar.\n\nGracias por los paseos, por las pláticas, por las fotos en el barco y por todas las risas que no salieron en ninguna foto.\n\nQuise hacerte este regalo para decirte algo sencillo: tú vales mucho para mí, y me da mucho gusto que estés en mi vida.\n\nCon amor y cariño,\ntu siempre bonita:\n\nLaura",
     },
   },
 };

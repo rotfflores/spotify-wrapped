@@ -311,6 +311,7 @@
       el.innerHTML = `<div class="gate" id="gate">
           <div class="orb pop" style="--d:0">${IC.heart}</div>
           <div class="w-head l a" style="--d:2">${h(C.gateTitle)}</div>
+          ${C.gateFrom ? `<div class="gate-from a" style="--d:3">${h(C.gateFrom)}</div>` : ""}
           <button class="btn big a" id="btnStart" style="--d:4">▶ ${h(C.gateButton)}</button>
           <div class="small a" style="--d:5">${h(C.gateHint)}</div>
           ${WR.demo && WR.demo.enabled ? `<div class="demo-pill a" style="--d:6">${h(WR.demo.label)}</div>` : ""}
@@ -340,7 +341,7 @@
       el.innerHTML = `<div class="w-sub a" style="--d:0">${h(C.kicker)}</div>
         <div class="w-head l a" style="--d:1;margin-top:calc(var(--u)*3)">${h(C.title)}</div>
         <div class="hero-name fit pop" style="--d:3;margin:calc(var(--u)*5) 0 calc(var(--u)*7)">${h(WR.to)}</div>
-        <button class="btn lime big a" style="--d:5" id="btnDiscover">${h(C.button)} ↓</button>
+        <button class="btn lime big a" style="--d:5" id="btnDiscover">${h(C.button)}&nbsp;↓</button>
         ${deco(11, ["note", "spark", "flower"], 3, [[7, 14, "left"], [78, 90, "right"], [60, 70, "left"]], [16, 10])}`;
       addFx(el, "swirlBoth");
       $("#btnDiscover", el).addEventListener("click", () => { Sfx.tap(); next(); });
@@ -636,7 +637,7 @@
         <div class="deckbox a ${S.voice ? "open" : ""}" id="deck" style="--d:1">
           <button class="pack" id="pack" aria-label="${h(P.packSub || "Abrir paquete")}">
             <img class="pl" src="${chromeSrc("flower")}" alt="">
-            <div class="pt">${h(P.packTitle || "Tu\npersona\nprincipal")}</div>
+            <div class="pt fit">${h(P.packTitle || "Tu\npersona\nprincipal")}</div>
             <div class="pv">WRAPPED${h(WR.year)}</div>
             <div class="pf"><span>${h(P.packSub || "")}</span><span>#1-1</span></div>
           </button>
@@ -838,7 +839,7 @@
               <div class="sfoot"><span>${h(WR.to)} &amp; ${h(WR.from)}</span><span class="logo">${IC.heart}</span></div></div></div>
           <div class="scard" id="stripCard"><div class="sart"><canvas></canvas></div>
             <div id="stripSlot" style="position:relative;z-index:1;margin-top:calc(var(--u)*6);display:flex;justify-content:center;height:56%"></div>
-            <div class="sbody"><div class="sh">${h(WR.booth.phrase)}</div>
+            <div class="sbody"><div class="sh">${h(WR.final.stripTitle || WR.booth.phrase)}</div>
               <div class="sfoot"><span>${h(WR.booth.heading || "Fotomatón")}</span><span class="logo">${IC.heart}</span></div></div></div>
         </div>
         <div class="dots" id="dots"><i class="on"></i><i></i><i></i></div>

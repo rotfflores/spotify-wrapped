@@ -144,6 +144,7 @@ img,video,canvas{display:block;max-width:100%}
 @keyframes orbFloat{50%{transform:translateY(calc(var(--u)*-2))}}
 @keyframes beat{50%{transform:scale(1.12)}}
 .gate .w-head{margin-top:calc(var(--u)*9);color:var(--purple);white-space:pre-line}
+.gate-from{margin-top:calc(var(--u)*4);font-family:var(--display);font-weight:700;font-size:calc(var(--u)*4);line-height:1.25;color:var(--lime)}
 .gate .btn{margin-top:calc(var(--u)*9)}
 .gate .small{margin-top:calc(var(--u)*4)}
 .demo-pill{margin-top:calc(var(--u)*5);font-size:calc(var(--u)*2.7);font-weight:800;letter-spacing:.2em;text-transform:uppercase;padding:calc(var(--u)*1.5) calc(var(--u)*4);border:1px solid #ffffff55;border-radius:99px;opacity:.85}
@@ -263,7 +264,7 @@ img,video,canvas{display:block;max-width:100%}
 .pack::after{content:"";position:absolute;left:0;right:0;top:0;height:calc(var(--u)*3);background:repeating-linear-gradient(90deg,#ffffffaa 0 calc(var(--u)*.8),#ffffff22 calc(var(--u)*.8) calc(var(--u)*1.6))}
 @keyframes foil{to{transform:translate(8%,6%) rotate(8deg)}}
 @keyframes packFloat{50%{transform:translateY(calc(var(--u)*-1.4)) rotate(-.6deg)}}
-.pack .pt{position:absolute;left:calc(var(--u)*5.6);top:calc(var(--u)*16);font-family:var(--anton);font-weight:400;font-size:calc(var(--u)*16.4);line-height:1;color:#0b0b0b;letter-spacing:-.004em;white-space:pre-line;z-index:2}
+.pack .pt{position:absolute;right:calc(var(--u)*16);left:calc(var(--u)*5.6);top:calc(var(--u)*16);font-family:var(--anton);font-weight:400;font-size:calc(var(--u)*16.4);line-height:1;color:#0b0b0b;letter-spacing:-.004em;white-space:pre-line;z-index:2}
 .pack .pf{position:absolute;left:calc(var(--u)*5.6);right:calc(var(--u)*5.6);bottom:calc(var(--u)*5.2);display:flex;justify-content:space-between;align-items:flex-end;font-family:var(--cond);font-stretch:70%;font-weight:800;font-size:calc(var(--u)*4.4);line-height:1.04;color:#0b0b0b;text-transform:uppercase;z-index:2}
 .pack .pf span:first-child{max-width:62%}
 .pack .pv{position:absolute;right:calc(var(--u)*3);top:calc(var(--u)*17);writing-mode:vertical-rl;font-family:var(--anton);font-weight:400;font-size:calc(var(--u)*10);line-height:1;color:#0b0b0b;letter-spacing:.004em;text-transform:uppercase;z-index:2}
@@ -392,7 +393,7 @@ img,video,canvas{display:block;max-width:100%}
 .sheet-wrap.closing .sheet-scrim{animation:fadeOut .35s both}
 @keyframes fadeOut{to{opacity:0}}
 .photo-card{position:relative;border-radius:calc(var(--u)*2);overflow:hidden;box-shadow:0 calc(var(--u)*3) calc(var(--u)*10) #0009;margin-bottom:calc(var(--u)*5);background:#000}
-.photo-card img,.photo-card video{width:100%;max-height:48cqh;object-fit:cover}
+.photo-card img,.photo-card video{width:100%;max-height:48cqh;object-fit:cover;object-position:50% 8%}
 .photo-card.polaroid{background:#fff;padding:calc(var(--u)*3) calc(var(--u)*3) calc(var(--u)*10);transform:rotate(-2.5deg);border-radius:calc(var(--u)*1)}
 .photo-card.polaroid img{max-height:44cqh;border-radius:2px}
 .photo-card.vinyl img{border-radius:50%;aspect-ratio:1;max-height:none;width:80%;margin:auto;animation:spin 8s linear infinite}
@@ -425,6 +426,7 @@ img,video,canvas{display:block;max-width:100%}
 @keyframes bulb{50%{opacity:.25;box-shadow:none}}
 .viewport{position:relative;margin:0 auto;width:70%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#4a4a6a,#0b0b16 55%);padding:calc(var(--u)*3);box-shadow:inset 0 0 0 calc(var(--u)*1) #ffffff40,0 calc(var(--u)*1.5) calc(var(--u)*4) #0008}
 .lens{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:radial-gradient(circle at 50% 50%,#0f1030 0,#05050f 55%,#1a1a40 58%,#0a0a1a 100%)}
+.lens:not(.live) video{visibility:hidden}   /* sin cámara, algunos Android pintan aquí el icono de «reproducir» */
 .lens video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1)}
 .lens::before{content:"";position:absolute;inset:18%;border-radius:50%;border:calc(var(--u)*.8) solid #3a3a90;box-shadow:inset 0 0 calc(var(--u)*6) #6a6aff88;z-index:2;pointer-events:none;transition:opacity .4s}
 .lens::after{content:"";position:absolute;width:22%;height:22%;left:22%;top:18%;border-radius:50%;background:radial-gradient(circle,#fff9,transparent 70%);z-index:3;pointer-events:none}
@@ -537,4 +539,8 @@ img,video,canvas{display:block;max-width:100%}
 .reduce .a,.reduce .pop,.reduce .row,.reduce .opt{opacity:1!important;transform:none!important;filter:none!important}
 .reduce .strip.printing{animation:none!important;transform:translateY(-35%)}
 @media (prefers-reduced-motion:reduce){.a,.pop,.row,.opt{opacity:1!important;transform:none!important;filter:none!important}}
-@media (max-height:700px){.ai-t.big{font-size:calc(var(--u)*5.2)}.alb-stage{width:calc(var(--u)*56)}.alb-row{width:calc(var(--u)*56);margin-top:calc(var(--u)*6)}.screen.albums{padding-top:calc(env(safe-area-inset-top,0px) + var(--u)*22)}.soul-ic{width:calc(var(--u)*16)}.soul-facts{margin-top:calc(var(--u)*4.4);gap:calc(var(--u)*3) calc(var(--u)*4)}.screen.soul-res{padding-top:calc(env(safe-area-inset-top,0px) + 11cqh)}.sum-hint{display:none}.w-num{font-size:calc(var(--u)*19)}.w-num.xl{font-size:calc(var(--u)*24)}.machine{width:calc(var(--u)*58)}.hero-chrome{width:calc(var(--u)*36)}.orb{width:calc(var(--u)*36);height:calc(var(--u)*36)}.gate .btn{margin-top:calc(var(--u)*6)}.gate .w-head{margin-top:calc(var(--u)*6)}}
+@media (max-height:700px){.ai-t.big{font-size:calc(var(--u)*5.2)}.alb-stage{width:calc(var(--u)*56)}.alb-row{width:calc(var(--u)*56);margin-top:calc(var(--u)*6)}.screen.albums{padding-top:calc(env(safe-area-inset-top,0px) + var(--u)*22)}.soul-ic{width:calc(var(--u)*16)}.soul-facts{margin-top:calc(var(--u)*4.4);gap:calc(var(--u)*3) calc(var(--u)*4)}.screen.soul-res{padding-top:calc(env(safe-area-inset-top,0px) + 11cqh)}.sum-hint{display:none}.w-num{font-size:calc(var(--u)*19)}.w-num.xl{font-size:calc(var(--u)*24)}.machine{width:calc(var(--u)*58)}.hero-chrome{width:calc(var(--u)*36)}.orb{width:calc(var(--u)*36);height:calc(var(--u)*36)}.gate-from{margin-top:calc(var(--u)*4);font-family:var(--display);font-weight:700;font-size:calc(var(--u)*4);line-height:1.25;color:var(--lime)}
+.gate .btn{margin-top:calc(var(--u)*6)}.gate .w-head{margin-top:calc(var(--u)*6)}}
+
+.btn.lime.big{white-space:nowrap;padding-left:calc(var(--u)*6);padding-right:calc(var(--u)*6)}
+@media (max-height:700px){.cover-3d{width:calc(var(--u)*46)}.reveal{gap:calc(var(--u)*2.6)}}
