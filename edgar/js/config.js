@@ -40,6 +40,7 @@ window.WRAPPED = {
     noche:   { file: "assets/audio/de-la-noche-a-la-manana.mp3", cover: "assets/img/cover-noche.jpg", title: "De la Noche a la Mañana", artist: "Elefante", startAt: 190.4, endAt: 252.0, volume: 0.9 },  // 3:11 · tramo final (el archivo acaba con 10 s de silencio)
     heart:   { file: "assets/audio/my-heart-will-go-on.mp3", cover: "assets/img/cover-heart.jpg", title: "My Heart Will Go On", artist: "Céline Dion", startAt: 202.6, endAt: 246.8, volume: 0.9 },  // 3:24 · CANCIÓN ESPECIAL: último coro tras el cambio de tono
     quiero:  { file: "assets/audio/quiero-estar-estramboticos.mp3", cover: "assets/img/cover-quiero.jpg?v=3", title: "Quiero Estar", artist: "Los Estrambóticos", startAt: 120.9, endAt: 227.0, volume: 0.9 },  // 2:02 · coro fuerte y todo el tramo final
+    arrullo: { file: "assets/audio/arrullo-de-estrellas.mp3", cover: "assets/img/cover-arrullo.jpg", title: "Arrullo de Estrellas", artist: "Zoé", startAt: 152.8, endAt: 217.0, volume: 0.9 },  // 2:34 · coro final, el tramo más fuerte (después se apaga)
     ubago:   { file: "assets/audio/aunque-no-te-pueda-ver.mp3", cover: "assets/img/cover-ubago.jpg", title: "Aunque No Te Pueda Ver", artist: "Alex Ubago", startAt: 170.0, endAt: 230.0, volume: 0.9 },  // 2:51 · coro final
     love:    { file: "assets/audio/love.mp3", cover: "assets/img/cover-love.jpg", title: "Love", artist: "Zoé", startAt: 160.4, endAt: 207.5, volume: 0.9 },  // 2:41 · tramo final con toda la banda
     todo:    { file: "assets/audio/todo-lo-fue.mp3", cover: "assets/img/cover-todo.jpg", title: "Todo Lo Fue", artist: "Lenin Ramírez", startAt: 140.2, endAt: 178.0, volume: 0.9 },  // 2:21 · último coro tras el quiebre
@@ -59,8 +60,8 @@ window.WRAPPED = {
      video / poster: video de fondo de la sección (mp4 H.264 vertical, mudo, de 6 a 12 s; hace bucle solo) y su imagen de portada
                      mientras carga. SOLO se usa con videoBackground: true. Los de ejemplo los genera tools/make_videos.js con las fotos;
                      reemplázalos por los del cliente. "" = esa sección queda con el fondo de siempre.
-     Mantén el orden y los `id` de las secciones (las pantallas de js/app.js los usan). Hay 12 secciones + la pista oculta y 8 canciones:
-     Tiempo y Cifras comparten «Oye Mi Amor»; Momentos y Fotomatón, «Quiero Estar» (Momentos espera «Arrullo de Estrellas»); «My Heart Will Go On» suena al revelar el quiz y en la pista oculta; y «Kilómetros»
+     Mantén el orden y los `id` de las secciones (las pantallas de js/app.js los usan). Hay 12 secciones + la pista oculta y 9 canciones:
+     Tiempo y Cifras comparten «Oye Mi Amor»; «My Heart Will Go On» suena al revelar el quiz y en la pista oculta; y «Kilómetros»
      se repite: abre en la portada y vuelve en Final y Resumen, entrando por otro coro (`startAt`). Las demás suenan una sola vez. */
   sections: [
     { id: "portada",   name: "Portada",     track: "km", video: "assets/video/portada.mp4",   poster: "assets/video/portada.jpg" },
@@ -69,7 +70,7 @@ window.WRAPPED = {
     { id: "genero",    name: "Género",      track: "noche", video: "assets/video/genero.mp4",    poster: "assets/video/genero.jpg" },
     { id: "quiz",      name: "Adivina",     track: "heart", video: "assets/video/quiz.mp4",      poster: "assets/video/quiz.jpg",
       trackOn: "reveal" /* la canción elegida entra al revelar la respuesta; antes sigue la anterior, más bajita */, bed: 0.4 },
-    { id: "momentos",  name: "Momentos",    track: "quiero", video: "assets/video/momentos.mp4",  poster: "assets/video/momentos.jpg" },   // incluye la pila de fotos que se deslizan (`albums`)
+    { id: "momentos",  name: "Momentos",    track: "arrullo", video: "assets/video/momentos.mp4",  poster: "assets/video/momentos.jpg" },   // incluye la pila de fotos que se deslizan (`albums`)
     { id: "fotomaton", name: "Fotomatón",   track: "quiero", video: "assets/video/fotomaton.mp4", poster: "assets/video/fotomaton.jpg" },
     { id: "persona",   name: "Tu persona",  track: "ubago", video: "assets/video/persona.mp4",   poster: "assets/video/persona.jpg", duckOnVoice: 0.12 },
     { id: "alma",      name: "Persona especial", track: "love", video: "",                           poster: "" },
