@@ -1,0 +1,217 @@
+{
+  "client": "Gustavo Castillo y Daniela Rico",
+  "photos_are_demo_stock": false,
+  "note": "8 fotos enviadas por WhatsApp el 2026-12-30, todas usadas (crop = x, y, ancho, alto en la foto original). En momento-3 aparece una niña. NO ejecutar tools/download_assets.py ni tools/make_assets.py.",
+  "assets": [
+    {
+      "file": "assets/img/persona.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (1).jpeg",
+      "crop": [
+        0,
+        10,
+        1009,
+        1261
+      ]
+    },
+    {
+      "file": "assets/img/genero-1.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (2).jpeg (girada 90°)",
+      "crop": [
+        0,
+        150,
+        900,
+        1125
+      ]
+    },
+    {
+      "file": "assets/img/genero-2.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (4).jpeg",
+      "crop": [
+        0,
+        0,
+        960,
+        1200
+      ]
+    },
+    {
+      "file": "assets/img/genero-3.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (6).jpeg",
+      "crop": [
+        0,
+        40,
+        992,
+        1240
+      ]
+    },
+    {
+      "file": "assets/img/quiz-intro.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM.jpeg",
+      "crop": [
+        0,
+        150,
+        900,
+        1125
+      ]
+    },
+    {
+      "file": "assets/img/momento-1.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.51 PM.jpeg",
+      "crop": [
+        190,
+        560,
+        460,
+        575
+      ]
+    },
+    {
+      "file": "assets/img/momento-2.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (6).jpeg",
+      "crop": [
+        330,
+        60,
+        640,
+        800
+      ]
+    },
+    {
+      "file": "assets/img/momento-3.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (3).jpeg",
+      "crop": [
+        0,
+        470,
+        720,
+        900
+      ]
+    },
+    {
+      "file": "assets/img/plan-1.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.51 PM.jpeg",
+      "crop": [
+        0,
+        250,
+        720,
+        720
+      ]
+    },
+    {
+      "file": "assets/img/plan-2.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (5).jpeg",
+      "crop": [
+        0,
+        10,
+        450,
+        450
+      ]
+    },
+    {
+      "file": "assets/img/final-1.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (6).jpeg",
+      "crop": [
+        180,
+        60,
+        940,
+        1175
+      ]
+    },
+    {
+      "file": "assets/img/final-2.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.51 PM.jpeg",
+      "crop": [
+        0,
+        300,
+        720,
+        900
+      ]
+    },
+    {
+      "file": "assets/img/video-poster.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (1).jpeg",
+      "crop": [
+        60,
+        60,
+        880,
+        1100
+      ]
+    },
+    {
+      "file": "assets/img/fotomaton-1.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (6).jpeg",
+      "crop": [
+        300,
+        60,
+        700,
+        525
+      ]
+    },
+    {
+      "file": "assets/img/fotomaton-2.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM.jpeg",
+      "crop": [
+        0,
+        215,
+        900,
+        675
+      ]
+    },
+    {
+      "file": "assets/img/fotomaton-3.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.52 PM (4).jpeg",
+      "crop": [
+        0,
+        0,
+        960,
+        720
+      ]
+    },
+    {
+      "file": "assets/img/fotomaton-4.jpg",
+      "source": "WhatsApp Image 2026-12-30 at 2.59.51 PM.jpeg",
+      "crop": [
+        240,
+        630,
+        370,
+        277
+      ]
+    },
+    {
+      "file": "assets/img/cover-amor.jpg",
+      "source": "Carátula de iTunes (600×600): Los Gemelos De Sinaloa · AMARTE ME HIZO ODIARTE"
+    },
+    {
+      "file": "assets/img/cover-contacto.jpg",
+      "source": "Carátula de iTunes (600×600): Camilo Séptimo · Navegantes"
+    },
+    {
+      "file": "assets/img/cover-desnuda.jpg",
+      "source": "Carátula de iTunes (600×600): Ricardo Arjona · Sin Daños a Terceros"
+    },
+    {
+      "file": "assets/img/cover-distancia.jpg",
+      "source": "Carátula de iTunes (600×600): Siddhartha · Únicos"
+    },
+    {
+      "file": "assets/img/cover-elemento.jpg",
+      "source": "Carátula de iTunes (600×600): Enjambre · Enjambre y los Huéspedes del Orbe"
+    },
+    {
+      "file": "assets/img/cover-elvis.jpg",
+      "source": "Carátula de iTunes (600×600): Elvis Presley · Blue Hawaii"
+    },
+    {
+      "file": "assets/img/cover-luna.jpg",
+      "source": "Carátula de iTunes (600×600): Jósean Log · Háblate de Mí"
+    },
+    {
+      "file": "assets/img/cover-nadie.jpg",
+      "source": "Carátula de iTunes (600×600): Morat · Cuando Nadie Ve (sencillo)"
+    },
+    {
+      "file": "assets/img/cover-suerte.jpg",
+      "source": "Carátula de iTunes (600×600): Morat · Balas Perdidas (Edición Especial)"
+    },
+    {
+      "file": "assets/img/cover-tu.jpg",
+      "source": "Carátula de iTunes (600×600): Pablo Alborán · Pablo Alborán"
+    }
+  ]
+}
